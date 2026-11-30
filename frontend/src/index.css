@@ -920,7 +920,7 @@ button {
 
 .svc-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 14px;
 }
 
@@ -1000,6 +1000,86 @@ button {
 
 .svc .textlink {
   margin-top: auto;
+}
+
+/* ---------- systems ---------- */
+
+.sys-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+
+.sys-grid > .reveal {
+  display: flex;
+}
+
+.sys-grid > .reveal > .sys {
+  flex: 1;
+}
+
+.sys {
+  display: flex;
+  flex-direction: column;
+}
+
+.sys:hover {
+  transform: translateY(-2px);
+}
+
+.sys-ico {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(139, 92, 246, 0.22);
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+
+.sys h3 {
+  font-size: 16.5px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 7px;
+}
+
+.sys p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.62;
+}
+
+.sys-note {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 16px;
+  padding: 24px 26px;
+  border: 1px dashed var(--line-2);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+}
+
+.sys-note h3 {
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+
+.sys-note p {
+  max-width: 64ch;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.sys-note .btn {
+  flex: none;
 }
 
 /* ---------- work ---------- */
@@ -2346,7 +2426,8 @@ button {
 /* ---------- responsive ---------- */
 
 @media (max-width: 1100px) {
-  .svc-grid {
+  .svc-grid,
+  .sys-grid {
     grid-template-columns: 1fr 1fr;
   }
 }
@@ -2462,8 +2543,14 @@ button {
 }
 
 @media (max-width: 700px) {
-  .svc-grid {
+  .svc-grid,
+  .sys-grid {
     grid-template-columns: 1fr;
+  }
+
+  .sys-note {
+    flex-direction: column;
+    align-items: flex-start;
   }
 
   .social-list {
@@ -2581,6 +2668,7 @@ button {
 
 @media (hover: none) {
   .svc:hover,
+  .sys:hover,
   .work-card:hover {
     transform: none;
   }

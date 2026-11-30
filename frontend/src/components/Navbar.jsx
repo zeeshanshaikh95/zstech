@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 export const NAV_LINKS = [
   { id: 'hero', label: 'Home' },
   { id: 'services', label: 'Services' },
+  { id: 'systems', label: 'Systems' },
   { id: 'work', label: 'Work' },
   { id: 'social', label: 'Social' },
   { id: 'process', label: 'Process' },

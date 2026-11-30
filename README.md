@@ -1,7 +1,8 @@
 # ZS Tech — agency website
 
-Websites that actually work. A fast React site for ZS Tech, a web design and
-development studio in Hyderabad.
+Websites, apps and systems that work. A fast React site for ZS Tech, a digital
+studio in Hyderabad building websites, business apps, extensions, custom
+software, social media and SEO for small businesses.
 
 ## Stack
 
@@ -21,11 +22,10 @@ frontend/
   src/
     App.jsx               page composition
     index.css             design system + all styles
-    components/           Navbar, Hero, Services, Work, Social, FAQ, Contact…
-    hooks/useCounter.js   stat counter
+    components/           Navbar, Hero, Services, Systems, Work, Social, FAQ, Contact…
     context/              toast notifications
 backend/
-  data/siteData.js        services, projects, social plans, testimonials, contact
+  data/siteData.js        services, systems, projects, social plans, testimonials, contact
   routes/                 GET /api/data, POST /api/contact (optional)
 ```
 

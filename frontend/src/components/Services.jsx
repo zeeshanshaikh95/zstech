@@ -7,6 +7,26 @@ const ICONS = {
       <polyline points="8 6 2 12 8 18" />
     </svg>
   ),
+  app: (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="6" y="2" width="12" height="20" rx="2.6" />
+      <path d="M10 5h4" />
+      <path d="M11 18.5h2" />
+    </svg>
+  ),
+  extension: (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M8.5 3.5a2.5 2.5 0 0 1 5 0V5H17a1 1 0 0 1 1 1v3.5h1.5a2.5 2.5 0 0 1 0 5H18V18a1 1 0 0 1-1 1h-3.5v1.5a2.5 2.5 0 0 1-5 0V19H5a1 1 0 0 1-1-1v-3.5H5.5a2.5 2.5 0 0 0 0-5H4V6a1 1 0 0 1 1-1h3.5z" />
+    </svg>
+  ),
+  systems: (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <rect x="3" y="3" width="7" height="7" rx="1.6" />
+      <rect x="14" y="3" width="7" height="7" rx="1.6" />
+      <rect x="3" y="14" width="7" height="7" rx="1.6" />
+      <rect x="14" y="14" width="7" height="7" rx="1.6" />
+    </svg>
+  ),
   social: (
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       <circle cx="18" cy="5" r="2.6" />
@@ -39,13 +59,14 @@ export default function Services({ services }) {
           <div>
             <span className="kicker">What we do</span>
             <h2 className="sec-title">
-              Everything your brand<br />
-              needs <span className="serif">online.</span>
+              One team for the whole<br />
+              <span className="serif">digital side.</span>
             </h2>
           </div>
           <p className="sec-sub">
-            Custom websites, social media management and the strategy that
-            connects them — all built around your brand, never a template.
+            Websites, apps, extensions, custom systems, social media and SEO —
+            designed and built around how your business actually works. Never
+            a template.
           </p>
         </Reveal>
 

@@ -42,8 +42,8 @@ export default function Footer({ contact }) {
               <span className="brand-name">ZS <span>Tech</span></span>
             </a>
             <p>
-              We build websites that work — custom design, clean code and
-              support long after launch.
+              We build websites, apps, extensions and custom systems that work
+              — plus the social media and SEO that keep your business growing.
             </p>
             <div className="foot-social">
               {socials.map((s) => (
@@ -60,6 +60,7 @@ export default function Footer({ contact }) {
             <h3>Explore</h3>
             <a href="#hero">Home</a>
             <a href="#services">Services</a>
+            <a href="#systems">Systems</a>
             <a href="#work">Work</a>
             <a href="#social">Social</a>
             <a href="#process">Process</a>

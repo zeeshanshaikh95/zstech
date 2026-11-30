@@ -26,9 +26,9 @@ export default function Social({ social }) {
             <span className="serif">handled.</span>
           </h2>
           <p className="sec-sub">
-            A website gets people to your door. Social keeps you in their feed.
-            We plan, create and post the whole thing — so your brand shows up
-            every week without you touching it.
+            A website or app gets people to your door. Social keeps you in
+            their feed. We plan, create and post the whole thing — so your
+            brand shows up every week without you touching it.
           </p>
 
           <div className="social-list">

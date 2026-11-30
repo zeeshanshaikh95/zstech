@@ -56,8 +56,8 @@ export default function Work({ projects, contact }) {
             </h2>
           </div>
           <p className="sec-sub">
-            Four recent builds for local businesses. Open any card for the
-            full case study.
+            Recent website builds for local businesses. App and system case
+            studies are available on request — open any card for the full story.
           </p>
         </Reveal>
 

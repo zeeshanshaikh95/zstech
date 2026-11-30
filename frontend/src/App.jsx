@@ -8,6 +8,7 @@ import MobileDrawer from './components/MobileDrawer.jsx';
 import Hero from './components/Hero.jsx';
 import Clients from './components/Clients.jsx';
 import Services from './components/Services.jsx';
+import Systems from './components/Systems.jsx';
 import Work from './components/Work.jsx';
 import Social from './components/Social.jsx';
 import Process from './components/Process.jsx';
@@ -47,6 +48,7 @@ function Site() {
         <Hero />
         <Clients />
         <Services services={siteData.services} />
+        <Systems systems={siteData.systems} />
         <Work projects={siteData.projects} contact={contact} />
         <Social social={siteData.socialMedia} />
         <Process steps={siteData.processSteps} />

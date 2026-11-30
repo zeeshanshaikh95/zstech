@@ -12,15 +12,16 @@ const CODE = [
   <div key="1"><span className="t-c">{'// zstech.config.ts'}</span></div>,
   <div key="2"><span className="t-k">export const</span> project <span className="t-p">=</span> {'{'}</div>,
   <div key="3">{'  '}client<span className="t-p">:</span> <span className="t-s">"your-brand"</span><span className="t-p">,</span></div>,
-  <div key="4">{'  '}stack<span className="t-p">:</span> [<span className="t-s">"react"</span><span className="t-p">,</span> <span className="t-s">"vite"</span><span className="t-p">,</span> <span className="t-s">"css"</span>]<span className="t-p">,</span></div>,
-  <div key="5">{'  '}goals<span className="t-p">:</span> [<span className="t-s">"fast"</span><span className="t-p">,</span> <span className="t-s">"beautiful"</span><span className="t-p">,</span> <span className="t-s">"seo"</span>]<span className="t-p">,</span></div>,
-  <div key="6">{'}'}<span className="t-p">;</span></div>,
-  <div key="7">&nbsp;</div>,
-  <div key="8"><span className="t-k">export async function</span> <span className="t-f">launch</span><span className="t-p">()</span> {'{'}</div>,
-  <div key="9">{'  '}<span className="t-k">await</span> <span className="t-f">design</span><span className="t-p">(</span>project<span className="t-p">);</span>{'      '}<span className="t-c">// no templates</span></div>,
-  <div key="10">{'  '}<span className="t-k">await</span> <span className="t-f">build</span><span className="t-p">({'{'}</span> quality<span className="t-p">:</span> <span className="t-n">100</span> <span className="t-p">{'}'});</span></div>,
-  <div key="11">{'  '}<span className="t-k">return</span> <span className="t-s">"websites that work"</span><span className="t-p">;</span></div>,
-  <div key="12">{'}'}</div>,
+  <div key="4">{'  '}build<span className="t-p">:</span> [<span className="t-s">"websites"</span><span className="t-p">,</span> <span className="t-s">"apps"</span><span className="t-p">,</span> <span className="t-s">"extensions"</span><span className="t-p">,</span> <span className="t-s">"systems"</span>]<span className="t-p">,</span></div>,
+  <div key="5">{'  '}stack<span className="t-p">:</span> [<span className="t-s">"react"</span><span className="t-p">,</span> <span className="t-s">"node"</span><span className="t-p">,</span> <span className="t-s">"react-native"</span>]<span className="t-p">,</span></div>,
+  <div key="6">{'  '}goals<span className="t-p">:</span> [<span className="t-s">"fast"</span><span className="t-p">,</span> <span className="t-s">"beautiful"</span><span className="t-p">,</span> <span className="t-s">"automated"</span>]<span className="t-p">,</span></div>,
+  <div key="7">{'}'}<span className="t-p">;</span></div>,
+  <div key="8">&nbsp;</div>,
+  <div key="9"><span className="t-k">export async function</span> <span className="t-f">launch</span><span className="t-p">()</span> {'{'}</div>,
+  <div key="10">{'  '}<span className="t-k">await</span> <span className="t-f">design</span><span className="t-p">(</span>project<span className="t-p">);</span>{'      '}<span className="t-c">// no templates</span></div>,
+  <div key="11">{'  '}<span className="t-k">await</span> <span className="t-f">build</span><span className="t-p">({'{'}</span> quality<span className="t-p">:</span> <span className="t-n">100</span> <span className="t-p">{'}'});</span></div>,
+  <div key="12">{'  '}<span className="t-k">return</span> <span className="t-s">"systems that work"</span><span className="t-p">;</span></div>,
+  <div key="13">{'}'}</div>,
 ];
 
 export default function Hero() {
@@ -34,13 +35,15 @@ export default function Hero() {
           </span>
 
           <h1 className="hero-title">
-            Websites that<br />
-            <span className="serif">actually work.</span>
+            Websites, apps<br />
+            &amp; systems that<br />
+            <span className="serif">work.</span>
           </h1>
 
           <p className="hero-sub">
-            We design and build fast, custom websites for small businesses — and
-            run the social media that keeps them growing. No templates, no bloat.
+            We design and build websites, business apps, extensions and custom
+            software — then run the social media and SEO that keeps it all
+            growing. No templates, no bloat.
           </p>
 
           <div className="hero-actions">
@@ -53,13 +56,14 @@ export default function Hero() {
           </div>
 
           <ul className="hero-points">
-            <li><Check /> No templates</li>
-            <li><Check /> 2–4 week delivery</li>
+            <li><Check /> Websites &amp; apps</li>
+            <li><Check /> Custom systems</li>
+            <li><Check /> Social &amp; SEO</li>
             <li><Check /> Support after launch</li>
           </ul>
         </div>
 
-        <div className="code" role="img" aria-label="Code sample showing a ZS Tech project configuration">
+        <div className="code" role="img" aria-label="Code sample showing a ZS Tech project configuration for websites, apps, extensions and systems">
           <div className="code-glow" aria-hidden="true" />
           <div className="code-bar">
             <span className="code-dot" aria-hidden="true" />

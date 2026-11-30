@@ -66,13 +66,13 @@ export default function Contact({ contact }) {
             <div className="contact-copy">
               <span className="kicker">Get in touch</span>
               <h2 className="sec-title">
-                Let&apos;s build something<br />
-                <span className="serif">worth visiting.</span>
+                Let&apos;s build what<br />
+                <span className="serif">your business needs.</span>
               </h2>
               <p>
-                Tell us about your project and we will reply within 24 hours
-                with ideas, a timeline and a fixed price. No pressure, no
-                jargon.
+                Tell us about the website, app or system you have in mind and we
+                will reply within 24 hours with ideas, a timeline and a fixed
+                price. No pressure, no jargon.
               </p>
 
               <div className="contact-list">
@@ -104,7 +104,7 @@ export default function Contact({ contact }) {
               </div>
               <div className="field">
                 <label htmlFor="message">What do you need?</label>
-                <textarea id="message" name="message" placeholder="A website for my business, live before December…"
+                <textarea id="message" name="message" placeholder="A website, app or system for my business, live before December…"
                   value={form.message} onChange={set('message')} required />
               </div>
               <button type="submit" className="btn btn-primary">

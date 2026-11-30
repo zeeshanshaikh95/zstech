@@ -10,36 +10,54 @@ export const services = [
     num: '01',
     title: 'Custom Websites',
     description:
-      'Bespoke sites tailored to your brand and goals — designed to stand out, built to convert visitors into customers.',
-    tags: ['Branding', 'UI/UX'],
+      'Bespoke websites, landing pages and online stores tailored to your brand — designed to stand out, built to convert visitors into customers.',
+    tags: ['Websites', 'E-commerce'],
     icon: 'code',
   },
   {
-    id: 'modern-responsive',
+    id: 'business-apps',
     num: '02',
-    title: 'Modern & Responsive',
+    title: 'Business Apps',
     description:
-      'Pixel-perfect on every device — phone, tablet, desktop. Fluid layouts and smooth interactions everywhere.',
-    tags: ['Mobile-first', 'Animations'],
-    icon: 'devices',
+      'Mobile and web apps for your customers or your team — booking apps, loyalty apps, field apps and internal tools that work on every device.',
+    tags: ['iOS', 'Android', 'Web apps'],
+    icon: 'app',
   },
   {
-    id: 'built-to-grow',
+    id: 'business-extensions',
     num: '03',
-    title: 'Built to Grow',
+    title: 'Business Extensions',
     description:
-      'SEO-friendly, fast and scalable from day one. A site that works hard so your business keeps compounding.',
-    tags: ['SEO', 'Speed'],
-    icon: 'growth',
+      'Browser extensions, Shopify and WordPress plugins, and add-ons that plug into the tools you already use and remove the busywork.',
+    tags: ['Chrome', 'Shopify', 'WordPress'],
+    icon: 'extension',
+  },
+  {
+    id: 'custom-systems',
+    num: '04',
+    title: 'Custom Software & Systems',
+    description:
+      'CRM, inventory, billing, booking and operations systems built around how your business actually runs — not how a template thinks it should.',
+    tags: ['CRM', 'Automation', 'Dashboards'],
+    icon: 'systems',
   },
   {
     id: 'social-media',
-    num: '04',
+    num: '05',
     title: 'Social Media Management',
     description:
       'We plan, create and post your content — reels, carousels, stories and replies — so your brand stays visible every week.',
     tags: ['Strategy', 'Reels'],
     icon: 'social',
+  },
+  {
+    id: 'seo-growth',
+    num: '06',
+    title: 'SEO & Growth',
+    description:
+      'Fast, search-friendly builds with analytics, local SEO and ongoing improvements — so your site, app or system keeps compounding.',
+    tags: ['SEO', 'Speed', 'Analytics'],
+    icon: 'growth',
   },
 ];
 
@@ -145,10 +163,10 @@ export const projects = [
 ];
 
 export const processSteps = [
-  { num: '01', kick: 'Discovery', title: 'We Listen', detail: 'Your goals, audience and brand — we dig deep to understand what success looks like for you.' },
-  { num: '02', kick: 'Design', title: 'We Design', detail: 'Custom wireframes and visuals crafted around your brand — not a template in sight.' },
-  { num: '03', kick: 'Develop', title: 'We Build', detail: 'Clean, fast, SEO-ready code with buttery animations and mobile-first precision.' },
-  { num: '04', kick: 'Launch', title: 'We Grow', detail: 'Launch, measure, refine. We stay on board to help your site keep performing.' },
+  { num: '01', kick: 'Discovery', title: 'We Listen', detail: 'Your goals, customers, workflows and the tools you already use — we dig deep to understand what success looks like for your business.' },
+  { num: '02', kick: 'Design', title: 'We Design', detail: 'Custom wireframes and visuals for your website, app or system — mapped around real tasks and real people, not a template.' },
+  { num: '03', kick: 'Build', title: 'We Build', detail: 'Clean, fast, SEO-ready code for web, mobile, extensions and back-office systems — with buttery interactions and mobile-first precision.' },
+  { num: '04', kick: 'Launch', title: 'We Grow', detail: 'Launch, train your team, measure and refine. We stay on board to support, improve and scale what we built together.' },
 ];
 
 export const stats = [
@@ -167,24 +185,26 @@ export const testimonials = [
 ];
 
 export const faq = [
-  { q: 'How long does a project take?', a: 'Most websites ship in 2–4 weeks depending on scope. We share a clear timeline before we start, and keep you updated at every step — no black boxes, ever.' },
-  { q: 'Do you use templates?', a: 'Never. Every site is designed and coded from scratch around your brand. Templates are how websites end up looking identical — we exist to make yours unforgettable.' },
-  { q: 'Will my website work on mobile?', a: 'Absolutely. Every build is mobile-first, so it looks sharp and loads fast on phones, tablets and desktops alike.' },
-  { q: 'What if I need changes after launch?', a: 'We stay with you after launch with support and maintenance plans. You can request tweaks anytime, and we\'ll handle them fast.' },
+  { q: 'What can you build for my business?', a: 'Websites and online stores, customer or internal apps, browser extensions and platform plugins, and full custom systems — CRM, inventory, billing, booking, dashboards and automations. We also run social media and SEO. If it is digital and your business needs it, ask us.' },
+  { q: 'How long does a project take?', a: 'Websites usually ship in 2–4 weeks. Apps, extensions and custom systems are scoped separately — a focused build can take 3–6 weeks, while larger platforms run longer. You get a clear timeline and milestones before we start.' },
+  { q: 'Do you use templates?', a: 'Never. Every website, app, extension and system is designed and coded from scratch around your business. Templates are how businesses end up looking identical — we exist to make yours unforgettable.' },
+  { q: 'Can you extend the tools we already use?', a: 'Yes. We build browser extensions, Shopify and WordPress plugins, and add-ons that connect to your existing software — plus integrations with WhatsApp, payments, Google Sheets, email and more.' },
+  { q: 'Will it work on mobile?', a: 'Absolutely. Every build is mobile-first, so websites and apps look sharp and load fast on phones, tablets and desktops alike.' },
+  { q: 'Can you take over or improve an existing project?', a: 'Yes. We can audit, fix, redesign or extend an existing website, app or system — and we will tell you honestly if a rebuild is the better call.' },
+  { q: 'What happens after launch?', a: 'We stay with you after launch with support and maintenance plans. You can request changes, new features or a next phase anytime, and we will handle them fast.' },
 ];
 
 export const marqueeItems = [
-  'WE BUILD', 'WEBSITES', 'THAT WORK', '⚡',
-  'CUSTOM WEBSITES', 'MODERN & RESPONSIVE', 'BUILT TO GROW',
-  'SEO-FRIENDLY', 'FAST', 'SCALABLE',
+  'WE BUILD', 'WEBSITES', 'APPS', 'SYSTEMS', 'EXTENSIONS', 'THAT WORK', '⚡',
+  'SOCIAL MEDIA', 'AUTOMATION', 'SEO-FRIENDLY', 'FAST', 'SCALABLE',
 ];
 
 export const altMarqueeItems = [
-  'Web Design', 'Development', 'SEO', 'Performance', 'UI/UX', 'Branding', 'Support',
+  'Web Design', 'App Development', 'Extensions', 'Custom Software', 'Automation', 'SEO', 'Social Media', 'Support',
 ];
 
 export const typewriterWords = [
-  'custom websites', 'modern designs', 'powerful performance', 'growth-ready brands',
+  'custom websites', 'business apps', 'custom systems', 'social media that grows',
 ];
 
 export const contact = {
@@ -202,6 +222,39 @@ export const heroStats = [
   { value: '20+', label: 'Projects' },
   { value: '15+', label: 'Clients' },
   { value: '2', label: 'Cities' },
+];
+
+export const systems = [
+  {
+    icon: 'calendar',
+    title: 'Booking & Scheduling',
+    detail: 'Appointments, reminders, deposits and calendars that keep your day full — without the phone tag.',
+  },
+  {
+    icon: 'users',
+    title: 'CRM & Sales',
+    detail: 'Every lead, quote, follow-up and customer note in one place, so nothing slips through the cracks.',
+  },
+  {
+    icon: 'box',
+    title: 'Inventory & Billing',
+    detail: 'Stock, orders, invoices, payments and low-stock alerts in a single flow your team can actually use.',
+  },
+  {
+    icon: 'gear',
+    title: 'Team & Operations',
+    detail: 'Staff roles, attendance, tasks and approvals built for salons, clinics, studios and service teams.',
+  },
+  {
+    icon: 'chart',
+    title: 'Dashboards & Reports',
+    detail: 'Live numbers on sales, enquiries and performance — no spreadsheets stitched together at midnight.',
+  },
+  {
+    icon: 'bolt',
+    title: 'Automations & Integrations',
+    detail: 'Connect WhatsApp, payments, Google Sheets, email and your existing tools so repetitive work runs itself.',
+  },
 ];
 
 export const socialMedia = {
@@ -238,6 +291,7 @@ export default {
   services,
   projects,
   processSteps,
+  systems,
   stats,
   testimonials,
   faq,
