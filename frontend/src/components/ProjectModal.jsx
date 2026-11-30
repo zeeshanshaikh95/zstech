@@ -46,7 +46,7 @@ export default function ProjectModal({ project, onClose, contact }) {
         <div
           className="modal-banner"
           style={{
-            background: `linear-gradient(155deg, ${theme.bg} 0%, #0b0b10 88%)`,
+            background: `linear-gradient(155deg, ${theme.bg} 0%, #081019 88%)`,
             '--pv-accent': theme.accent,
           }}
         >

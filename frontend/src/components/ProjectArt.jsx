@@ -18,9 +18,9 @@ const THEMES = {
     cta: 'Book a consult',
   },
   ep: {
-    bg: '#1b1436',
-    accent: '#c084fc',
-    glow: 'rgba(168, 85, 247, 0.18)',
+    bg: '#07282e',
+    accent: '#2dd4bf',
+    glow: 'rgba(45, 212, 191, 0.18)',
     url: 'yourname.dev',
     mark: 'ZS',
     title: 'Your work, worth seeing.',

@@ -178,8 +178,8 @@ export const stats = [
 
 export const testimonials = [
   { initials: 'AM', gradient: 'linear-gradient(135deg,#16a34a,#4ade80)', name: 'Afreen Mohsin Khan', role: 'Owner · Health Harvest', text: 'ZS Tech understood exactly what my patients needed. Bookings went up within the first month — the site just feels like me.' },
-  { initials: 'AK', gradient: 'linear-gradient(135deg,#8b5cf6,#6366f1)', name: 'Anwar K.', role: 'Owner · Blossom AC Services', text: 'People now book AC service visits from their phones at midnight. The booking system paid for itself in weeks.' },
-  { initials: 'ZS', gradient: 'linear-gradient(135deg,#38bdf8,#818cf8)', name: 'Shaikh Zeeshan', role: 'Developer · ZS TECH', text: 'Every portfolio we ship turns a plain bio into a personal brand. Recruiters notice — and that was the whole point.' },
+  { initials: 'AK', gradient: 'linear-gradient(135deg,#0b7ce6,#38d8f0)', name: 'Anwar K.', role: 'Owner · Blossom AC Services', text: 'People now book AC service visits from their phones at midnight. The booking system paid for itself in weeks.' },
+  { initials: 'ZS', gradient: 'linear-gradient(135deg,#0284c7,#6fe6ff)', name: 'Shaikh Zeeshan', role: 'Developer · ZS TECH', text: 'Every portfolio we ship turns a plain bio into a personal brand. Recruiters notice — and that was the whole point.' },
   { initials: 'SR', gradient: 'linear-gradient(135deg,#ec4899,#f472b6)', name: 'Salwa M.', role: 'Startup Founder · Hyderabad', text: 'We went from an idea to a live, gorgeous website in under three weeks. Communication was insanely clear the whole way.' },
   { initials: 'MA', gradient: 'linear-gradient(135deg,#f59e0b,#fbbf24)', name: 'Mehmood A.', role: 'Small Business · Mumbai', text: 'Finally a website that doesn’t look like every other template online. Customers literally compliment the design.' },
 ];
