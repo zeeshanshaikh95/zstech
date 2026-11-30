@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import BrandMark from './BrandMark.jsx';
 
 export const NAV_LINKS = [
   { id: 'hero', label: 'Home' },
@@ -55,7 +56,7 @@ export default function Navbar({ menuOpen, onToggle, onClose }) {
     <header className={`nav ${scrolled ? 'scrolled' : ''}`}>
       <div className="wrap nav-inner">
         <a className="brand" href="#hero" onClick={onClose}>
-          <span className="brand-mark" aria-hidden="true">ZS</span>
+          <BrandMark />
           <span className="brand-name">ZS <span>Tech</span></span>
         </a>
 

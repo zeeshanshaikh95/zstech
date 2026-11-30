@@ -1,3 +1,5 @@
+import BrandMark from './BrandMark.jsx';
+
 const ICONS = {
   instagram: (
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -38,7 +40,7 @@ export default function Footer({ contact }) {
         <div className="foot-grid">
           <div className="foot-brand">
             <a className="brand" href="#hero">
-              <span className="brand-mark" aria-hidden="true">ZS</span>
+              <BrandMark />
               <span className="brand-name">ZS <span>Tech</span></span>
             </a>
             <p>

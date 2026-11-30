@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { NAV_LINKS } from './Navbar.jsx';
+import BrandMark from './BrandMark.jsx';
 
 export default function MobileDrawer({ open, onClose, contact }) {
   useEffect(() => {
@@ -25,7 +26,7 @@ export default function MobileDrawer({ open, onClose, contact }) {
       >
         <div className="drawer-head">
           <a className="brand" href="#hero" onClick={onClose}>
-            <span className="brand-mark" aria-hidden="true">ZS</span>
+            <BrandMark />
             <span className="brand-name">ZS <span>Tech</span></span>
           </a>
           <button type="button" className="drawer-close" aria-label="Close menu" onClick={onClose}>
