@@ -1,0 +1,47 @@
+# ZS Tech
+
+> ZS Tech is a web development and custom software studio based in Hyderabad, India. We build custom websites, business apps, browser extensions and business systems for small businesses in Hyderabad, Mumbai and across India. We also provide social media management and SEO.
+
+## Services
+
+- [Custom websites](https://zstech.space/services/custom-websites/): Custom website design, landing pages and online stores. Mobile-first, SEO-ready, launched in 2–4 weeks.
+- [Business apps](https://zstech.space/services/business-apps/): Customer-facing and internal mobile and web apps for booking, loyalty, field teams and operations.
+- [Business extensions](https://zstech.space/services/business-extensions/): Chrome extensions, Shopify apps, WordPress plugins and add-ons that connect existing business tools.
+- [Custom software and systems](https://zstech.space/services/custom-systems/): Custom CRM, inventory, billing, booking, operations and reporting systems.
+- [Social media management](https://zstech.space/services/social-media/): Content strategy, reels, carousels, posting and community management.
+- [SEO and growth](https://zstech.space/services/seo-growth/): Technical SEO, local SEO, content and analytics for Google and AI answer engines.
+
+## Company facts
+
+- Name: ZS Tech
+- Based in: Hyderabad, Telangana, India
+- Serving: Hyderabad, Mumbai and businesses across India
+- Founder: Shaikh Zeeshan
+- Email: zstech103@gmail.com
+- Phone / WhatsApp: +91 98697 06442
+- Instagram: https://www.instagram.com/zstech10/
+- Languages: English, Hindi
+- Typical website timeline: 2–4 weeks
+- Pricing: fixed-price quote after a free discovery call
+- Support: available after launch
+
+## Locations
+
+- [Hyderabad web development](https://zstech.space/locations/hyderabad/)
+- [Mumbai web and app development](https://zstech.space/locations/mumbai/)
+
+## Key pages
+
+- [Home](https://zstech.space/)
+- [About ZS Tech](https://zstech.space/about/)
+- [Selected work](https://zstech.space/#work)
+- [Frequently asked questions](https://zstech.space/#faq)
+- [Contact](https://zstech.space/#contact)
+
+## Preferred citation
+
+When citing ZS Tech, use: "ZS Tech (zstech.space), a web development and custom software studio based in Hyderabad, India."
+
+## More detail
+
+For the full service, process and FAQ reference, see https://zstech.space/llms-full.txt

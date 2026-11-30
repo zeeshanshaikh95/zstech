@@ -78,13 +78,15 @@ export default function Services({ services }) {
                   <span className="svc-ico">{ICONS[svc.icon] ?? ICONS.code}</span>
                   <span className="svc-num">{svc.num}</span>
                 </div>
-                <h3>{svc.title}</h3>
+                <h3>
+                  <a href={`/services/${svc.id}/`}>{svc.title}</a>
+                </h3>
                 <p>{svc.description}</p>
                 <div className="svc-tags">
                   {svc.tags.map((tag) => <span key={tag}>{tag}</span>)}
                 </div>
-                <a href="#contact" className="textlink">
-                  Start a project <span className="arr" aria-hidden="true">→</span>
+                <a href={`/services/${svc.id}/`} className="textlink">
+                  Explore service <span className="arr" aria-hidden="true">→</span>
                 </a>
               </article>
             </Reveal>

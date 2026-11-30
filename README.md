@@ -20,14 +20,31 @@ preloader.
 frontend/
   index.html              fonts, meta, favicon, JSON-LD
   src/
-    App.jsx               page composition
+    App.jsx               router + page composition
     index.css             design system + all styles
     components/           Navbar, Hero, Marquee, Services, Systems, AutomationFlow, Work…
+    pages/                Home, service, location, about and 404 routes
+    data/pages.js         service/location/about content and route metadata
+    lib/usePageSeo.js     per-route title, description and canonical updates
     context/              toast notifications
+  scripts/generate-seo.mjs  static route HTML, meta, schema and sitemap
+  public/                 robots.txt, llms.txt, llms-full.txt, sitemap.xml
 backend/
   data/siteData.js        services, systems, projects, social plans, testimonials, contact
   routes/                 GET /api/data, POST /api/contact (optional)
 ```
+
+## SEO, AEO & GEO
+
+- Dedicated service, location and about pages are generated at build time with
+  unique titles, descriptions, canonicals and static fallback content.
+- JSON-LD covers `ProfessionalService`/`LocalBusiness`, `WebSite`, `WebPage`,
+  `Service`, `FAQPage`, `BreadcrumbList`, `AboutPage` and founder `Person`.
+- `robots.txt` allows search and AI crawlers, including GPTBot, OAI-SearchBot,
+  PerplexityBot and ClaudeBot.
+- `llms.txt` and `llms-full.txt` give answer engines a concise and detailed
+  reference for ZS Tech.
+- `sitemap.xml` is regenerated on every build from the route list.
 
 ## Commands
 

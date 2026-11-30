@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useLocation } from 'react-router-dom';
 import BrandMark from './BrandMark.jsx';
 
 export const NAV_LINKS = [
@@ -14,6 +15,8 @@ export const NAV_LINKS = [
 export default function Navbar({ menuOpen, onToggle, onClose }) {
   const [scrolled, setScrolled] = useState(false);
   const [active, setActive] = useState('hero');
+  const { pathname } = useLocation();
+  const home = pathname === '/' ? '' : '/';
 
   useEffect(() => {
     let raf = 0;
@@ -55,21 +58,24 @@ export default function Navbar({ menuOpen, onToggle, onClose }) {
   return (
     <header className={`nav ${scrolled ? 'scrolled' : ''}`}>
       <div className="wrap nav-inner">
-        <a className="brand" href="#hero" onClick={onClose}>
+        <a className="brand" href={`${home}#hero`} onClick={onClose}>
           <BrandMark />
           <span className="brand-name">ZS <span>Tech</span></span>
         </a>
 
         <nav className="nav-links" aria-label="Main">
           {NAV_LINKS.map(({ id, label }) => (
-            <a key={id} href={`#${id}`} className={active === id ? 'active' : ''}>
+            <a key={id} href={`${home}#${id}`} className={pathname === '/' && active === id ? 'active' : ''}>
               {label}
             </a>
           ))}
+          <a href="/about/" className={pathname.startsWith('/about') ? 'active' : ''}>
+            About
+          </a>
         </nav>
 
         <div className="nav-right">
-          <a href="#contact" className="btn btn-primary">
+          <a href={`${home}#contact`} className="btn btn-primary">
             Start a project
           </a>
           <button

@@ -31,7 +31,7 @@ export default function Hero() {
         <div className="hero-copy">
           <span className="pill">
             <span className="dot" aria-hidden="true" />
-            Available for new projects
+            Hyderabad · Available for new projects
           </span>
 
           <h1 className="hero-title">

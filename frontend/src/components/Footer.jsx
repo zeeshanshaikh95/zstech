@@ -1,4 +1,6 @@
+import { useLocation } from 'react-router-dom';
 import BrandMark from './BrandMark.jsx';
+import { locationPages, servicePages } from '../data/pages.js';
 
 const ICONS = {
   instagram: (
@@ -27,6 +29,10 @@ const ICONS = {
 };
 
 export default function Footer({ contact }) {
+  const { pathname } = useLocation();
+  const home = pathname === '/' ? '' : '/';
+  const anchor = (id) => `${home}#${id}`;
+
   const socials = [
     { label: 'Instagram', href: contact?.instagram ?? 'https://instagram.com/zstech10', icon: ICONS.instagram },
     { label: 'Email', href: `mailto:${contact?.email ?? 'zstech103@gmail.com'}`, icon: ICONS.email },
@@ -39,13 +45,13 @@ export default function Footer({ contact }) {
       <div className="wrap">
         <div className="foot-grid">
           <div className="foot-brand">
-            <a className="brand" href="#hero">
+            <a className="brand" href={anchor('hero')}>
               <BrandMark />
               <span className="brand-name">ZS <span>Tech</span></span>
             </a>
             <p>
-              We build websites, apps, extensions and custom systems that work
-              — plus the social media and SEO that keep your business growing.
+              ZS Tech is a digital studio in Hyderabad building websites, apps,
+              extensions and custom systems for businesses across India.
             </p>
             <div className="foot-social">
               {socials.map((s) => (
@@ -58,15 +64,23 @@ export default function Footer({ contact }) {
             </div>
           </div>
 
-          <nav className="foot-col" aria-label="Footer">
+          <nav className="foot-col" aria-label="Explore">
             <h3>Explore</h3>
-            <a href="#hero">Home</a>
-            <a href="#services">Services</a>
-            <a href="#systems">Systems</a>
-            <a href="#work">Work</a>
-            <a href="#social">Social</a>
-            <a href="#process">Process</a>
-            <a href="#contact">Contact</a>
+            <a href={anchor('hero')}>Home</a>
+            <a href={anchor('services')}>Services</a>
+            <a href={anchor('systems')}>Systems</a>
+            <a href={anchor('work')}>Work</a>
+            <a href="/about/">About</a>
+            <a href={anchor('contact')}>Contact</a>
+          </nav>
+
+          <nav className="foot-col" aria-label="Services">
+            <h3>Services</h3>
+            {servicePages.map((service) => (
+              <a key={service.slug} href={`/services/${service.slug}/`}>
+                {service.nav}
+              </a>
+            ))}
           </nav>
 
           <div className="foot-col">
@@ -76,7 +90,12 @@ export default function Footer({ contact }) {
             <a href={contact?.instagram ?? 'https://instagram.com/zstech10'} target="_blank" rel="noopener noreferrer">
               {contact?.instagramHandle ?? '@zstech10'}
             </a>
-            <span>{contact?.cities ?? 'Hyderabad · Mumbai'}</span>
+            <span>{contact?.cities ?? 'Hyderabad · Mumbai · India'}</span>
+            {locationPages.map((location) => (
+              <a key={location.slug} href={`/locations/${location.slug}/`}>
+                {location.nav} web development
+              </a>
+            ))}
           </div>
         </div>
 
@@ -85,7 +104,7 @@ export default function Footer({ contact }) {
           <div className="fl">
             <a href={contact?.instagram ?? 'https://instagram.com/zstech10'} target="_blank" rel="noopener noreferrer">Instagram</a>
             <a href={`mailto:${contact?.email ?? 'zstech103@gmail.com'}`}>Email</a>
-            <a href="#hero">Back to top ↑</a>
+            <a href={anchor('hero')}>Back to top ↑</a>
           </div>
         </div>
       </div>

@@ -1,8 +1,12 @@
 import { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import { NAV_LINKS } from './Navbar.jsx';
 import BrandMark from './BrandMark.jsx';
 
 export default function MobileDrawer({ open, onClose, contact }) {
+  const { pathname } = useLocation();
+  const home = pathname === '/' ? '' : '/';
+
   useEffect(() => {
     const onResize = () => {
       if (window.innerWidth > 980) onClose();
@@ -25,7 +29,7 @@ export default function MobileDrawer({ open, onClose, contact }) {
         aria-hidden={!open}
       >
         <div className="drawer-head">
-          <a className="brand" href="#hero" onClick={onClose}>
+          <a className="brand" href={`${home}#hero`} onClick={onClose}>
             <BrandMark />
             <span className="brand-name">ZS <span>Tech</span></span>
           </a>
@@ -38,15 +42,19 @@ export default function MobileDrawer({ open, onClose, contact }) {
 
         <nav className="drawer-links" aria-label="Main">
           {NAV_LINKS.map(({ id, label }, i) => (
-            <a key={id} href={`#${id}`} onClick={onClose}>
+            <a key={id} href={`${home}#${id}`} onClick={onClose}>
               <span className="n">{String(i + 1).padStart(2, '0')}</span>
               {label}
             </a>
           ))}
+          <a href="/about/" onClick={onClose}>
+            <span className="n">{String(NAV_LINKS.length + 1).padStart(2, '0')}</span>
+            About
+          </a>
         </nav>
 
         <div className="drawer-foot">
-          <a className="btn btn-primary" href="#contact" onClick={onClose}>
+          <a className="btn btn-primary" href={`${home}#contact`} onClick={onClose}>
             Start a project
           </a>
           <div className="drawer-contact">

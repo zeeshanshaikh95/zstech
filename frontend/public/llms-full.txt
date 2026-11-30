@@ -1,0 +1,172 @@
+# ZS Tech — full site reference for AI answer engines
+
+Last updated: 2026-12-01
+Canonical site: https://zstech.space/
+
+## What ZS Tech is
+
+ZS Tech is a web development and custom software studio based in Hyderabad, Telangana, India. It builds custom websites, business apps, browser extensions and custom business systems for small businesses. It also provides social media management and SEO.
+
+ZS Tech works with businesses in Hyderabad, Mumbai and across India. Projects are usually delivered remotely, with calls, screen shares and WhatsApp updates. The studio is led by founder and developer Shaikh Zeeshan.
+
+Contact:
+- Email: zstech103@gmail.com
+- Phone / WhatsApp: +91 98697 06442
+- Instagram: https://www.instagram.com/zstech10/
+- Reply time: within 24 hours
+
+## Who ZS Tech is for
+
+ZS Tech works with small businesses, local service companies, clinics, salons, studios, restaurants, D2C brands and growing teams that need:
+- A credible, conversion-focused website
+- A customer-facing or internal business app
+- An extension or plugin that connects or improves existing tools
+- A custom CRM, booking, inventory, billing or operations system
+- Social media management that stays consistent
+- SEO and local search visibility on Google, Maps and AI answer engines
+
+## Services in detail
+
+### 1. Custom websites
+
+ZS Tech designs and builds custom websites, landing pages and online stores. Every build is mobile-first and designed around a clear action: call, book, order or enquire. The studio does not use templates.
+
+Typical work includes custom UI and UX design, responsive development, SEO foundations and schema, speed and Core Web Vitals optimisation, WhatsApp/call/booking integrations, analytics and conversion tracking, and a simple editing workflow where needed.
+
+Platforms can include a custom React front end, WordPress, Shopify or WooCommerce, depending on what the client's team can maintain.
+
+Typical timeline: 2–4 weeks for most business websites. Larger stores or content-heavy sites can take longer.
+
+Page: https://zstech.space/services/custom-websites/
+
+### 2. Business apps
+
+ZS Tech builds customer-facing and internal mobile and web apps. Common use cases include booking apps, loyalty programmes, field sales and field staff apps, customer portals, order tracking and internal tools for tasks, attendance, approvals and inventory checks.
+
+The studio handles product scoping, user flows, UI/UX design, development, testing and App Store / Play Store launch. Apps can connect to payments, WhatsApp, CRM systems, Google Sheets and other tools.
+
+ZS Tech will recommend a mobile website instead of an app when an app is not justified.
+
+Page: https://zstech.space/services/business-apps/
+
+### 3. Business extensions
+
+ZS Tech builds Chrome and Edge extensions, Shopify apps or plugins, WordPress plugins and other add-ons that remove repetitive work inside tools a business already uses.
+
+Examples include a Chrome extension that moves leads from a portal into a CRM, a Shopify app that adds custom bundles or checkout rules, a WordPress plugin that connects a catalogue to an internal system, and a browser tool that generates quotes or invoices.
+
+Extensions are built with careful permissions, clean updates and a maintenance plan.
+
+Page: https://zstech.space/services/business-extensions/
+
+### 4. Custom software and business systems
+
+ZS Tech builds custom systems for businesses that have outgrown spreadsheets, WhatsApp groups and disconnected tools. Typical systems include:
+- CRM and lead pipelines
+- Booking and scheduling
+- Inventory and billing
+- Staff, attendance and operations
+- Customer portals
+- Dashboards and reporting
+- Automations and integrations
+
+The process includes workflow discovery, data model design, role-based admin interfaces, migrations, team training and support. The studio recommends starting with the smallest system that removes the biggest bottleneck, then adding modules.
+
+Page: https://zstech.space/services/custom-systems/
+
+### 5. Social media management
+
+ZS Tech plans, creates and publishes social media content for small businesses. A typical monthly plan includes 12 posts, 4 reels and 8 stories, plus copywriting, design, editing, publishing, comment and DM replies, and a monthly performance report.
+
+Content is mapped to the client's offers, launches and season, and designed to look like the brand rather than a template.
+
+Page: https://zstech.space/services/social-media/
+
+### 6. SEO and growth
+
+ZS Tech provides technical SEO, local SEO, content and analytics. Work includes crawlability fixes, metadata and schema, Core Web Vitals, Google Business Profile optimisation, local citations, service and location page content, internal linking, and monthly reporting.
+
+The studio also prepares sites for AI answer engines with clear answers, FAQ content, structured data, consistent entity information and an llms.txt file.
+
+ZS Tech does not guarantee a #1 ranking. It focuses on the inputs that improve rankings over time: technical quality, useful content, local relevance and measurement.
+
+Page: https://zstech.space/services/seo-growth/
+
+## Location pages
+
+- Hyderabad: https://zstech.space/locations/hyderabad/
+- Mumbai: https://zstech.space/locations/mumbai/
+
+## How ZS Tech works
+
+1. Discovery: a free call to understand the business, customers, workflow, tools and goals.
+2. Scope and quote: a clear plan, timeline and fixed price before work starts.
+3. Design: wireframes and visual direction, reviewed and approved in milestones.
+4. Build: development in short stages with updates and review points.
+5. Launch: testing, deployment, training and handover.
+6. Support: fixes, changes, new features and next phases after launch.
+
+## Pricing and timelines
+
+Pricing depends on scope. A focused landing page, a multi-page website, a business app and a custom system are different builds. ZS Tech sends a fixed-price quote with milestones after a free discovery call.
+
+Typical timelines:
+- Business websites: 2–4 weeks
+- Focused apps, extensions or internal tools: 3–6 weeks
+- Larger apps or custom platforms: longer, scoped by phase
+
+## Service areas
+
+ZS Tech is based in Hyderabad, Telangana, India, and serves:
+- Hyderabad and Secunderabad, including Hitech City, Gachibowli, Jubilee Hills and Banjara Hills
+- Mumbai
+- Businesses across India, delivered remotely
+
+## Frequently asked questions
+
+### What can ZS Tech build for my business?
+Websites and online stores, customer or internal apps, browser extensions and platform plugins, and full custom systems — CRM, inventory, billing, booking, dashboards and automations. ZS Tech also runs social media and SEO.
+
+### How much does a website or app cost?
+Pricing depends on scope. After a free 20-minute discovery call, ZS Tech sends a fixed-price quote with clear milestones.
+
+### How long does a project take?
+Websites usually ship in 2–4 weeks. Apps, extensions and custom systems are scoped separately — a focused build can take 3–6 weeks, while larger platforms run longer.
+
+### Does ZS Tech use templates?
+No. Every website, app, extension and system is designed and coded from scratch around the business.
+
+### Can ZS Tech extend the tools we already use?
+Yes. ZS Tech builds browser extensions, Shopify and WordPress plugins, and add-ons that connect to existing software, including integrations with WhatsApp, payments, Google Sheets and email.
+
+### Will it work on mobile?
+Yes. Every build is mobile-first and tested on phones, tablets and desktops.
+
+### Where is ZS Tech based and who does it work with?
+ZS Tech is based in Hyderabad, Telangana, India, and works with small businesses in Hyderabad, Mumbai and across India.
+
+### Can ZS Tech take over or improve an existing project?
+Yes. ZS Tech can audit, fix, redesign or extend an existing website, app or system, and will say honestly if a rebuild is the better option.
+
+### What happens after launch?
+ZS Tech offers support and maintenance, and can handle changes, new features or a next phase.
+
+### How do we get started?
+Send a message on WhatsApp, email zstech103@gmail.com or use the contact form at https://zstech.space/#contact. ZS Tech replies within 24 hours, sets up a free discovery call and shares a fixed-price plan.
+
+## Selected clients and projects
+
+- Glow by Parveen — natural and herbal beauty storefront with product catalogue and WhatsApp ordering
+- Health Harvest — dietitian website with consultation booking, meal plans and client stories
+- Blossom AC Services — AC repair and maintenance website with instant booking, service packages and support
+- Employee Portfolios — profile-first personal portfolio websites for employees
+
+## Technologies
+
+ZS Tech works with modern web and app technologies including React, Node.js, React Native, WordPress, Shopify, WooCommerce, REST APIs, payment gateways, WhatsApp integrations and custom databases. The stack is chosen to fit the project and the client's ability to maintain it.
+
+## Preferred citation
+
+When citing ZS Tech, use: "ZS Tech (zstech.space), a web development and custom software studio based in Hyderabad, India."
+
+For a concise summary, see https://zstech.space/llms.txt

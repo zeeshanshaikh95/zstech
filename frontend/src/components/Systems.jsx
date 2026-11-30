@@ -90,6 +90,9 @@ export default function Systems({ systems }) {
               Something not on the list? If your team runs it on paper or in
               spreadsheets, we will build it.
             </p>
+            <a className="textlink flow-link" href="/services/custom-systems/">
+              Explore custom systems <span className="arr" aria-hidden="true">→</span>
+            </a>
           </div>
           <AutomationFlow />
         </Reveal>

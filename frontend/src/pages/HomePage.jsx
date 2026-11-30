@@ -1,0 +1,40 @@
+import siteData from '../../../backend/data/siteData.js';
+import { homeMeta } from '../data/pages.js';
+import usePageSeo from '../lib/usePageSeo.js';
+
+import Hero from '../components/Hero.jsx';
+import Clients from '../components/Clients.jsx';
+import Marquee from '../components/Marquee.jsx';
+import Services from '../components/Services.jsx';
+import Systems from '../components/Systems.jsx';
+import Work from '../components/Work.jsx';
+import Social from '../components/Social.jsx';
+import Process from '../components/Process.jsx';
+import Stats from '../components/Stats.jsx';
+import Entity from '../components/Entity.jsx';
+import Testimonials from '../components/Testimonials.jsx';
+import FAQ from '../components/FAQ.jsx';
+import Contact from '../components/Contact.jsx';
+
+export default function HomePage() {
+  usePageSeo(homeMeta);
+  const { contact } = siteData;
+
+  return (
+    <>
+      <Hero />
+      <Clients />
+      <Marquee items={siteData.marqueeItems} />
+      <Services services={siteData.services} />
+      <Systems systems={siteData.systems} />
+      <Work projects={siteData.projects} contact={contact} />
+      <Social social={siteData.socialMedia} />
+      <Process steps={siteData.processSteps} />
+      <Stats stats={siteData.stats} />
+      <Entity contact={contact} />
+      <Testimonials testimonials={siteData.testimonials} />
+      <FAQ faq={siteData.faq} contact={contact} />
+      <Contact contact={contact} />
+    </>
+  );
+}

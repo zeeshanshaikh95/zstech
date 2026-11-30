@@ -3,8 +3,8 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  // Relative base so the build works from GitHub Pages / Netlify sub-paths.
-  base: './',
+  // Custom domain root (zstech.space) so nested route pages resolve assets.
+  base: '/',
   server: {
     port: 5173,
     // In dev, forward API calls to the Express backend.
