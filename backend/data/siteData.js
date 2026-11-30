@@ -195,7 +195,7 @@ export const faq = [
 ];
 
 export const marqueeItems = [
-  'WE BUILD', 'WEBSITES', 'APPS', 'SYSTEMS', 'EXTENSIONS', 'THAT WORK', '⚡',
+  'WE BUILD', 'WEBSITES', 'APPS', 'SYSTEMS', 'EXTENSIONS', 'THAT WORK',
   'SOCIAL MEDIA', 'AUTOMATION', 'SEO-FRIENDLY', 'FAST', 'SCALABLE',
 ];
 

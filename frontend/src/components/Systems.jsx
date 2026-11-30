@@ -1,4 +1,5 @@
 import Reveal from './Reveal.jsx';
+import AutomationFlow from './AutomationFlow.jsx';
 
 const ICONS = {
   calendar: (
@@ -74,17 +75,23 @@ export default function Systems({ systems }) {
           ))}
         </div>
 
-        <Reveal className="sys-note" delay={120}>
-          <div>
-            <h3>Something not on the list?</h3>
+        <Reveal className="flow-panel" delay={120}>
+          <div className="flow-copy">
+            <span className="kicker">One connected flow</span>
+            <h3>From first enquiry to paid invoice.</h3>
             <p>
-              If your team runs it on paper, in spreadsheets or across five
-              different tools, we can turn it into one clean system.
+              Every lead, booking, payment and report moves through one system
+              — no copy-paste, no lost paperwork, no end-of-day admin.
+            </p>
+            <a href="#contact" className="btn btn-primary">
+              Map my workflow <span className="arr" aria-hidden="true">→</span>
+            </a>
+            <p className="flow-note">
+              Something not on the list? If your team runs it on paper or in
+              spreadsheets, we will build it.
             </p>
           </div>
-          <a href="#contact" className="btn btn-ghost">
-            Tell us the workflow <span className="arr" aria-hidden="true">→</span>
-          </a>
+          <AutomationFlow />
         </Reveal>
       </div>
     </section>

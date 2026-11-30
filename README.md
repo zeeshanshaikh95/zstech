@@ -22,7 +22,7 @@ frontend/
   src/
     App.jsx               page composition
     index.css             design system + all styles
-    components/           Navbar, Hero, Services, Systems, Work, Social, FAQ, Contact…
+    components/           Navbar, Hero, Marquee, Services, Systems, AutomationFlow, Work…
     context/              toast notifications
 backend/
   data/siteData.js        services, systems, projects, social plans, testimonials, contact

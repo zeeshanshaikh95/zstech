@@ -7,6 +7,7 @@ import Navbar from './components/Navbar.jsx';
 import MobileDrawer from './components/MobileDrawer.jsx';
 import Hero from './components/Hero.jsx';
 import Clients from './components/Clients.jsx';
+import Marquee from './components/Marquee.jsx';
 import Services from './components/Services.jsx';
 import Systems from './components/Systems.jsx';
 import Work from './components/Work.jsx';
@@ -47,6 +48,7 @@ function Site() {
       <main id="main">
         <Hero />
         <Clients />
+        <Marquee items={siteData.marqueeItems} />
         <Services services={siteData.services} />
         <Systems systems={siteData.systems} />
         <Work projects={siteData.projects} contact={contact} />
