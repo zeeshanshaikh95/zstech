@@ -97,6 +97,33 @@ export default function Systems({ systems, standalone = false }) {
           </div>
           <AutomationFlow />
         </Reveal>
+
+        <Reveal className="system-preview" variant="zoom" delay={140}>
+          <div className="system-preview-frame">
+            <div className="system-preview-bar">
+              <span className="wb-dots" aria-hidden="true"><i /><i /><i /></span>
+              <span className="system-url">admin.zstech.space</span>
+              <span className="wb-live wb-demo"><i />Demo</span>
+            </div>
+            <img
+              src="/images/system-dashboard.jpg"
+              alt="ZS Tech admin dashboard showing demo leads, active projects, outstanding invoices and a revenue chart"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div className="system-preview-copy">
+            <span className="kicker">A real system</span>
+            <h3>Leads, projects and invoices.<br /><span className="serif">One calm view.</span></h3>
+            <p>
+              This is the ZS Tech admin panel, running on demo data — the same
+              kind of back office we build for your team.
+            </p>
+            <a href="/contact/" className="textlink">
+              Build my dashboard <span className="arr" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </Reveal>
       </div>
     </section>
   );

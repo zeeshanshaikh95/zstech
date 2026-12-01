@@ -69,6 +69,9 @@ export const projects = [
     name: 'Blue Miror',
     year: '2026',
     url: 'https://www.bluemiror.site/',
+    image: '/images/project-blue-miror.jpg',
+    video: '/images/project-blue-miror.mp4',
+    domain: 'bluemiror.site',
     description:
       'A refined salon and aesthetic clinic website for Mira Road East — full treatment menu with prices, product library, gallery and WhatsApp consultation booking.',
     summary:
@@ -94,6 +97,9 @@ export const projects = [
     name: 'Glow by Parveen',
     year: '2026',
     url: 'https://www.glowbyparveen.store/',
+    image: '/images/project-glow.jpg',
+    video: '/images/project-glow.mp4',
+    domain: 'glowbyparveen.store',
     description:
       'A soft, editorial storefront for handcrafted natural and herbal beauty — full catalogue, product pages and WhatsApp ordering.',
     summary:

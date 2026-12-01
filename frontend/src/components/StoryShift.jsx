@@ -41,6 +41,19 @@ export default function StoryShift() {
           </Reveal>
         </div>
 
+        <Reveal className="shift-photo" variant="zoom" delay={80}>
+          <img
+            src="/images/shift-after.jpg"
+            alt="Herbal skincare products from Glow by Parveen"
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption>
+            <span>After</span>
+            A store that sells while you sleep.
+          </figcaption>
+        </Reveal>
+
         <Reveal>
           <div className="shift-flow" aria-label="One connected flow from enquiry to review">
             {FLOW.map((step, index) => (

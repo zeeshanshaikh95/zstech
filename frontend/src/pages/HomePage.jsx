@@ -3,7 +3,7 @@ import { homeMeta } from '../data/pages.js';
 import usePageSeo from '../lib/usePageSeo.js';
 
 import Hero from '../components/Hero.jsx';
-import Marquee from '../components/Marquee.jsx';
+import ImageMarquee from '../components/ImageMarquee.jsx';
 import StoryProblem from '../components/StoryProblem.jsx';
 import StoryShift from '../components/StoryShift.jsx';
 import StoryRail from '../components/StoryRail.jsx';
@@ -27,7 +27,7 @@ export default function HomePage() {
     <>
       <StoryRail />
       <Hero />
-      <Marquee items={siteData.marqueeItems} />
+      <ImageMarquee />
       <StoryProblem />
       <StoryShift />
       <Services services={siteData.services} />

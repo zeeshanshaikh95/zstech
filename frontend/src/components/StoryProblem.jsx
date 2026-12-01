@@ -73,21 +73,38 @@ export default function StoryProblem() {
           </p>
         </Reveal>
 
-        <div className="scene-list">
-          {SCENES.map((scene, index) => (
-            <Reveal key={scene.time} delay={index * 90} variant="right">
-              <article className="scene">
-                <span className="scene-time">{scene.time}</span>
-                <span className="scene-icon" aria-hidden="true">
-                  {ICONS[scene.icon]}
-                </span>
-                <div className="scene-copy">
-                  <h3>{scene.title}</h3>
-                  <p>{scene.text}</p>
-                </div>
-              </article>
-            </Reveal>
-          ))}
+        <div className="story-right">
+          <div className="scene-list">
+            {SCENES.map((scene, index) => (
+              <Reveal key={scene.time} delay={index * 90} variant="right">
+                <article className="scene">
+                  <span className="scene-time">{scene.time}</span>
+                  <span className="scene-icon" aria-hidden="true">
+                    {ICONS[scene.icon]}
+                  </span>
+                  <div className="scene-copy">
+                    <h3>{scene.title}</h3>
+                    <p>{scene.text}</p>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+
+          <Reveal delay={120} variant="up">
+            <figure className="story-photo">
+              <img
+                src="/images/story-night.jpg"
+                alt="A salon storefront at night, still open behind the scenes"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption>
+                <span>23:10</span>
+                The site looks fine. The owner is still awake.
+              </figcaption>
+            </figure>
+          </Reveal>
         </div>
       </div>
     </section>

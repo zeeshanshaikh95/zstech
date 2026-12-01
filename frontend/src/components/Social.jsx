@@ -1,15 +1,15 @@
 import Reveal from './Reveal.jsx';
 
 const TILES = [
-  { label: 'Reel', className: 't1' },
-  { label: '', className: 't2' },
-  { label: '', className: 't3' },
-  { label: 'Carousel', className: 't4' },
-  { label: '', className: 't5' },
-  { label: '', className: 't6' },
-  { label: 'Story', className: 't7' },
-  { label: '', className: 't8' },
-  { label: '', className: 't9' },
+  { label: 'Reel', className: 't1', img: '/images/social-salon.jpg' },
+  { className: 't2', img: '/images/social-glow-soap.jpg' },
+  { className: 't3', img: '/images/social-hair.jpg' },
+  { label: 'Carousel', className: 't4', img: '/images/social-glow-oil.jpg' },
+  { className: 't5', img: '/images/social-glow-spa.jpg' },
+  { className: 't6', img: '/images/social-bm-shelf.jpg' },
+  { label: 'Story', className: 't7', img: '/images/social-face.jpg' },
+  { className: 't8', img: '/images/social-glow.jpg' },
+  { className: 't9', img: '/images/social-bm-bottles.jpg' },
 ];
 
 export default function Social({ social, standalone = false }) {
@@ -71,6 +71,7 @@ export default function Social({ social, standalone = false }) {
               <div className="phone-grid">
                 {TILES.map((tile) => (
                   <span key={tile.className} className={`tile ${tile.className}`}>
+                    <img src={tile.img} alt="" loading="lazy" decoding="async" />
                     {tile.label ? <em>{tile.label}</em> : null}
                   </span>
                 ))}

@@ -5,15 +5,50 @@ import ProjectModal from './ProjectModal.jsx';
 
 const WorkCard = memo(function WorkCard({ project, onOpen, delay }) {
   const theme = projectTheme(project.id);
+  const reduceMotion =
+    typeof window !== 'undefined' &&
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   return (
     <Reveal delay={delay}>
       <article className="card work-card">
         <div
-          className="work-media"
+          className={`work-media ${project.video || project.image ? 'work-media--shot' : ''}`}
           style={{ background: `radial-gradient(120% 100% at 50% 0%, ${theme.glow}, transparent 72%)` }}
         >
-          <ProjectArt project={project} />
+          {project.video || project.image ? (
+            <div className="work-shot-frame">
+              <div className="work-browser">
+                <span className="wb-dots" aria-hidden="true"><i /><i /><i /></span>
+                <span className="wb-url">{project.domain ?? project.name}</span>
+                <span className="wb-live"><i />Live</span>
+              </div>
+              {project.video && !reduceMotion ? (
+                <video
+                  className="work-shot"
+                  src={project.video}
+                  poster={project.image}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  aria-label={`${project.name} live website preview`}
+                />
+              ) : (
+                <img
+                  className="work-shot"
+                  src={project.image}
+                  alt={`${project.name} website`}
+                  loading="lazy"
+                  decoding="async"
+                />
+              )}
+            </div>
+          ) : (
+            <ProjectArt project={project} />
+          )}
         </div>
         <div className="work-body">
           <div className="work-meta">

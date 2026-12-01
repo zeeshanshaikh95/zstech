@@ -10,6 +10,12 @@ export default function Entity({ contact }) {
             A small studio with a{' '}
             <span className="serif">long attention span.</span>
           </h2>
+          <div className="entity-gallery" aria-hidden="true">
+            <img src="/images/social-bm-shelf.jpg" alt="" loading="lazy" decoding="async" />
+            <img src="/images/social-glow.jpg" alt="" loading="lazy" decoding="async" />
+            <img src="/images/social-face.jpg" alt="" loading="lazy" decoding="async" />
+            <img src="/images/social-hair.jpg" alt="" loading="lazy" decoding="async" />
+          </div>
         </Reveal>
 
         <Reveal delay={80} className="entity-copy">
