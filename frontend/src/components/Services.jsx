@@ -1,4 +1,5 @@
 import Reveal from './Reveal.jsx';
+import StackVisual from './StackVisual.jsx';
 
 const ICONS = {
   code: (
@@ -92,6 +93,21 @@ export default function Services({ services }) {
             </Reveal>
           ))}
         </div>
+
+        <Reveal className="stack-band" delay={120}>
+          <div className="stack-copy">
+            <span className="kicker">The complete stack</span>
+            <h3>One team for every layer.</h3>
+            <p>
+              Websites, apps, extensions, custom systems, social media and SEO —
+              designed to connect, not compete.
+            </p>
+            <a href="#systems" className="textlink">
+              See how it connects <span className="arr" aria-hidden="true">→</span>
+            </a>
+          </div>
+          <StackVisual />
+        </Reveal>
       </div>
     </section>
   );

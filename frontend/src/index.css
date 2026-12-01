@@ -1104,6 +1104,122 @@ button {
   margin-top: auto;
 }
 
+/* ---------- 3D capability stack ---------- */
+
+.stack-band {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+  margin-top: 18px;
+  padding: clamp(24px, 4vw, 40px);
+  border: 1px solid var(--line-2);
+  border-radius: 24px;
+  background:
+    radial-gradient(520px 260px at 82% 40%, rgba(56, 216, 240, 0.12), transparent 70%),
+    var(--surface);
+  overflow: hidden;
+}
+
+.stack-copy h3 {
+  font-size: clamp(23px, 2.6vw, 32px);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+
+.stack-copy p {
+  max-width: 42ch;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.stack-copy .textlink {
+  margin-top: 18px;
+}
+
+.stack-visual {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: clamp(20px, 3vw, 40px);
+  min-height: 290px;
+}
+
+.stack-scene {
+  display: grid;
+  place-items: center;
+  perspective: 900px;
+}
+
+.stack-plates {
+  position: relative;
+  width: 220px;
+  height: 160px;
+  transform-style: preserve-3d;
+  transform: rotateX(58deg) rotateZ(-38deg);
+  animation: stackFloat 7s ease-in-out infinite;
+}
+
+.stack-plate {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  border-radius: 22px;
+  background: linear-gradient(135deg, var(--from), var(--to));
+  box-shadow: 0 18px 30px rgba(0, 0, 0, 0.35);
+  transform: translateZ(calc(var(--i) * 17px));
+  opacity: 0.94;
+}
+
+.stack-labels {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  list-style: none;
+}
+
+.stack-labels li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.stack-labels li::before {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--accent-text), transparent);
+}
+
+.stack-labels li::after {
+  content: "";
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent-text);
+  box-shadow: 0 0 8px rgba(111, 230, 255, 0.6);
+}
+
+@keyframes stackFloat {
+  0%,
+  100% {
+    transform: rotateX(58deg) rotateZ(-38deg) translateY(0);
+  }
+  50% {
+    transform: rotateX(58deg) rotateZ(-38deg) translateY(-8px);
+  }
+}
+
 /* ---------- systems ---------- */
 
 .sys-grid {
@@ -2334,6 +2450,7 @@ button {
 }
 
 .tst {
+  position: relative;
   display: flex;
   flex-direction: column;
   gap: 18px;
@@ -2341,6 +2458,35 @@ button {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
+}
+
+.tst--3d {
+  border-color: rgba(111, 230, 255, 0.18);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.22);
+  transform-style: preserve-3d;
+  transition: transform 0.22s var(--ease), box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.tst--3d:hover {
+  border-color: rgba(111, 230, 255, 0.34);
+  box-shadow: 0 26px 60px rgba(0, 0, 0, 0.32), 0 0 0 1px rgba(111, 230, 255, 0.08);
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-3px);
+}
+
+.tst--3d blockquote {
+  padding-right: 20px;
+}
+
+.tst-star {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 19px;
+  height: 19px;
+  background: linear-gradient(135deg, var(--accent-text), var(--accent));
+  clip-path: polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+  opacity: 0.75;
+  pointer-events: none;
 }
 
 .tst p {
@@ -3135,6 +3281,10 @@ button {
     grid-template-columns: 1fr;
   }
 
+  .stack-band {
+    grid-template-columns: 1fr;
+  }
+
   .page-layout {
     grid-template-columns: 1fr;
   }
@@ -3223,6 +3373,23 @@ button {
 
   .entity-facts {
     grid-template-columns: 1fr;
+  }
+
+  .stack-visual {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    min-height: 230px;
+  }
+
+  .stack-labels {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 14px;
+  }
+
+  .stack-labels li::before {
+    width: 14px;
   }
 
   .page-highlights {
@@ -3413,6 +3580,10 @@ button {
 
   .phone,
   .plan-card {
+    animation: none !important;
+  }
+
+  .stack-plates {
     animation: none !important;
   }
 
