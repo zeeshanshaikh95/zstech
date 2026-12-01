@@ -31,7 +31,7 @@ export default function Hero() {
         <div className="hero-copy">
           <span className="pill">
             <span className="dot" aria-hidden="true" />
-            Hyderabad · Available for new projects
+            Hyderabad · Mumbai · India &amp; worldwide
           </span>
 
           <h1 className="hero-title">
@@ -42,8 +42,9 @@ export default function Hero() {
 
           <p className="hero-sub">
             We design and build websites, business apps, extensions and custom
-            software — then run the social media and SEO that keeps it all
-            growing. No templates, no bloat.
+            software for businesses in Hyderabad, Mumbai, across India and
+            internationally — then run the social media and SEO that keeps it
+            all growing. No templates, no bloat.
           </p>
 
           <div className="hero-actions">
@@ -60,6 +61,7 @@ export default function Hero() {
             <li><Check /> Custom systems</li>
             <li><Check /> Social &amp; SEO</li>
             <li><Check /> Support after launch</li>
+            <li><Check /> India &amp; worldwide</li>
           </ul>
         </div>
 

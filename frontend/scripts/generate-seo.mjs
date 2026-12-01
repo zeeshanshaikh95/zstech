@@ -64,7 +64,7 @@ function businessNode(areaServed) {
     email: SITE.email,
     telephone: SITE.phoneRaw,
     description:
-      'ZS Tech is a web development and custom software studio in Hyderabad, India. We build websites, business apps, extensions and systems for small businesses.',
+      'ZS Tech is a web development and custom software studio based in Hyderabad, India. We build websites, business apps, extensions and systems for businesses in Hyderabad, Mumbai, across India and internationally.',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Hyderabad',
@@ -110,6 +110,7 @@ const defaultArea = [
   { '@type': 'City', name: 'Hyderabad' },
   { '@type': 'City', name: 'Mumbai' },
   { '@type': 'Country', name: 'India' },
+  { '@type': 'Place', name: 'Worldwide' },
 ];
 
 function serviceSchema(page, url, areaServed, crumbs) {

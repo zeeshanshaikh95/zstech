@@ -856,7 +856,7 @@ button {
 .clients-inner {
   display: flex;
   align-items: center;
-  gap: 20px 44px;
+  gap: 18px 30px;
   flex-wrap: wrap;
   padding: 22px 0;
 }
@@ -873,7 +873,7 @@ button {
 .clients-list {
   display: flex;
   align-items: center;
-  gap: 14px 34px;
+  gap: 12px 24px;
   flex-wrap: wrap;
   list-style: none;
   font-size: 15px;
@@ -884,7 +884,7 @@ button {
 .clients-list li {
   display: flex;
   align-items: center;
-  gap: 34px;
+  gap: 24px;
 }
 
 .clients-list li + li::before {

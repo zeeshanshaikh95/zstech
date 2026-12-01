@@ -7,7 +7,7 @@ Canonical site: https://zstech.space/
 
 ZS Tech is a web development and custom software studio based in Hyderabad, Telangana, India. It builds custom websites, business apps, browser extensions and custom business systems for small businesses. It also provides social media management and SEO.
 
-ZS Tech works with businesses in Hyderabad, Mumbai and across India. Projects are usually delivered remotely, with calls, screen shares and WhatsApp updates. The studio is led by founder and developer Shaikh Zeeshan.
+ZS Tech works with businesses in Hyderabad, Mumbai, across India and internationally. Projects are usually delivered remotely, with calls, screen shares and WhatsApp updates. The studio is led by founder and developer Shaikh Zeeshan.
 
 Contact:
 - Email: zstech103@gmail.com
@@ -122,7 +122,7 @@ Typical timelines:
 ZS Tech is based in Hyderabad, Telangana, India, and serves:
 - Hyderabad and Secunderabad, including Hitech City, Gachibowli, Jubilee Hills and Banjara Hills
 - Mumbai
-- Businesses across India, delivered remotely
+- Businesses across India and international clients, delivered remotely
 
 ## Frequently asked questions
 
@@ -145,7 +145,7 @@ Yes. ZS Tech builds browser extensions, Shopify and WordPress plugins, and add-o
 Yes. Every build is mobile-first and tested on phones, tablets and desktops.
 
 ### Where is ZS Tech based and who does it work with?
-ZS Tech is based in Hyderabad, Telangana, India, and works with small businesses in Hyderabad, Mumbai and across India.
+ZS Tech is based in Hyderabad, Telangana, India, and works with businesses in Hyderabad, Mumbai, across India and internationally.
 
 ### Can ZS Tech take over or improve an existing project?
 Yes. ZS Tech can audit, fix, redesign or extend an existing website, app or system, and will say honestly if a rebuild is the better option.

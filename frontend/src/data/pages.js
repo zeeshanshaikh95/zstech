@@ -7,27 +7,27 @@ export const SITE = {
   phoneRaw: '+919869706422',
   instagram: 'https://www.instagram.com/zstech10/',
   instagramHandle: '@zstech10',
-  cities: 'Hyderabad · Mumbai · India',
+  cities: 'Hyderabad · Mumbai · India & worldwide',
 };
 
 export const homeMeta = {
   path: '/',
-  title: 'Web Development, Apps & Custom Software in Hyderabad | ZS Tech',
+  title: 'Web Development, Apps & Software in Hyderabad & Mumbai | ZS Tech',
   description:
-    'ZS Tech is a web development and custom software studio in Hyderabad, India. We build websites, business apps, extensions and systems for small businesses.',
+    'ZS Tech builds custom websites, business apps, extensions and software systems for businesses in Hyderabad, Mumbai, across India and internationally.',
 };
 
 export const servicePages = [
   {
     slug: 'custom-websites',
     nav: 'Custom Websites',
-    metaTitle: 'Custom Website Design in Hyderabad | ZS Tech',
+    metaTitle: 'Custom Website Design in Hyderabad & Mumbai | ZS Tech',
     metaDescription:
-      'Custom, mobile-first websites and online stores for small businesses in Hyderabad and Mumbai. Fixed pricing, 2–4 week launch and support after launch.',
+      'Custom, mobile-first websites and online stores for businesses in Hyderabad, Mumbai, across India and internationally. Fixed pricing and 2–4 week launch.',
     kicker: 'Web design & development',
-    h1: 'Custom website design and development in Hyderabad',
+    h1: 'Custom website design and development in Hyderabad & Mumbai',
     lead:
-      'We design and build fast, mobile-first websites and online stores for small businesses in Hyderabad, Mumbai and across India — never from a template.',
+      'We design and build fast, mobile-first websites and online stores for businesses in Hyderabad, Mumbai, across India and internationally — never from a template.',
     highlights: [
       {
         title: 'Built to convert',
@@ -60,7 +60,7 @@ export const servicePages = [
       {
         h2: 'A local team you can actually reach',
         body: [
-          'ZS Tech is based in Hyderabad and works with businesses in Mumbai and across India. You get a direct line to the person building your site, clear updates on WhatsApp and a reply within 24 hours.',
+          'ZS Tech is based in Hyderabad and works with businesses in Mumbai, across India and internationally. You get a direct line to the person building your site, clear updates on WhatsApp and a reply within 24 hours.',
         ],
       },
     ],
@@ -76,7 +76,7 @@ export const servicePages = [
     ],
     faqs: [
       {
-        q: 'How much does a website cost in Hyderabad?',
+        q: 'How much does a website cost in Hyderabad or Mumbai?',
         a: 'It depends on scope. A focused landing page, a multi-page business site and an online store are different builds. After a free discovery call we send a fixed-price quote with milestones, so you know the full cost before work starts.',
       },
       {
@@ -93,13 +93,13 @@ export const servicePages = [
   {
     slug: 'business-apps',
     nav: 'Business Apps',
-    metaTitle: 'Business App Development in Hyderabad | ZS Tech',
+    metaTitle: 'Business App Development in Hyderabad & Mumbai | ZS Tech',
     metaDescription:
-      'Custom mobile and web apps for small businesses — booking, loyalty, field teams and internal tools. Built in Hyderabad, deployed across India.',
+      'Custom mobile and web apps for businesses — booking, loyalty, field teams and internal tools. Built in Hyderabad, deployed across India and internationally.',
     kicker: 'App development',
     h1: 'Business app development for growing companies',
     lead:
-      'We build customer-facing and internal apps that replace spreadsheets, WhatsApp chaos and repetitive admin — for businesses in Hyderabad, Mumbai and across India.',
+      'We build customer-facing and internal apps that replace spreadsheets, WhatsApp chaos and repetitive admin — for businesses in Hyderabad, Mumbai, across India and internationally.',
     highlights: [
       {
         title: 'iOS, Android & web',
@@ -237,13 +237,13 @@ export const servicePages = [
   {
     slug: 'custom-systems',
     nav: 'Custom Systems',
-    metaTitle: 'Custom Software & Business Systems in Hyderabad | ZS Tech',
+    metaTitle: 'Custom Software & Business Systems | ZS Tech',
     metaDescription:
-      'Custom CRM, inventory, billing, booking and operations systems built around your business. Based in Hyderabad, serving Mumbai and businesses across India.',
+      'Custom CRM, inventory, billing, booking and operations systems built around your business. Based in Hyderabad, serving Mumbai, India and international clients.',
     kicker: 'Custom software',
-    h1: 'Custom software and business systems in Hyderabad',
+    h1: 'Custom software and business systems for growing companies',
     lead:
-      'Off-the-shelf tools force you to work their way. We build the CRM, inventory, billing, booking and reporting systems your team actually needs.',
+      'Off-the-shelf tools force you to work their way. We build the CRM, inventory, billing, booking and reporting systems your team actually needs — for businesses in Hyderabad, Mumbai, across India and internationally.',
     highlights: [
       {
         title: 'One source of truth',
@@ -309,13 +309,13 @@ export const servicePages = [
   {
     slug: 'social-media',
     nav: 'Social Media',
-    metaTitle: 'Social Media Management in Hyderabad | ZS Tech',
+    metaTitle: 'Social Media Management in Hyderabad & Mumbai | ZS Tech',
     metaDescription:
-      'Content strategy, reels, carousels, posting and community management for small businesses in Hyderabad and Mumbai. A clear monthly content plan.',
+      'Content strategy, reels, video editing, posting and community management for businesses in Hyderabad, Mumbai, across India and internationally.',
     kicker: 'Social media management',
     h1: 'Social media management for small businesses',
     lead:
-      'We plan, create and post your content — reels, carousels, stories and replies — so your brand shows up every week without you touching it.',
+      'We plan, create and post your content — reels, carousels, stories and replies — for businesses in Hyderabad, Mumbai, across India and internationally, so your brand shows up every week without you touching it.',
     highlights: [
       {
         title: 'Strategy & calendar',
@@ -392,13 +392,13 @@ export const servicePages = [
   {
     slug: 'seo-growth',
     nav: 'SEO & Growth',
-    metaTitle: 'SEO Services in Hyderabad for Small Business | ZS Tech',
+    metaTitle: 'SEO Services for Small Business | ZS Tech',
     metaDescription:
-      'Technical SEO, local SEO, content and analytics for small businesses in Hyderabad and Mumbai. Fast websites that get found on Google and AI search.',
+      'Technical SEO, local SEO, content and analytics for businesses in Hyderabad, Mumbai, across India and internationally. Get found on Google and AI search.',
     kicker: 'SEO & growth',
-    h1: 'SEO services for small businesses in Hyderabad',
+    h1: 'SEO services for small businesses',
     lead:
-      'Fast, search-friendly websites with technical SEO, local SEO, content and analytics — so customers find you on Google, Maps and AI answer engines.',
+      'Fast, search-friendly websites with technical SEO, local SEO, content and analytics — for businesses in Hyderabad, Mumbai, across India and internationally, so customers find you on Google, Maps and AI answer engines.',
     highlights: [
       {
         title: 'Technical SEO',
@@ -491,7 +491,7 @@ export const locationPages = [
       {
         h2: 'Serving Hyderabad and beyond',
         body: [
-          'We work with businesses across Hyderabad and Secunderabad, including teams in Hitech City, Gachibowli, Jubilee Hills, Banjara Hills and the surrounding areas. Projects are delivered remotely across Mumbai and India too.',
+          'We work with businesses across Hyderabad and Secunderabad, including teams in Hitech City, Gachibowli, Jubilee Hills, Banjara Hills and the surrounding areas. Projects are delivered remotely across Mumbai, India and internationally too.',
         ],
       },
     ],
@@ -506,7 +506,7 @@ export const locationPages = [
       },
       {
         q: 'Do you work with businesses outside Hyderabad?',
-        a: 'Yes. We work with clients in Mumbai and across India remotely, with the same process, timelines and support.',
+        a: 'Yes. We work with clients in Mumbai, across India and internationally, with the same process, timelines and support.',
       },
     ],
     related: ['custom-websites', 'business-apps', 'custom-systems'],
@@ -546,7 +546,7 @@ export const locationPages = [
     faqs: [
       {
         q: 'Can you work with a Mumbai business remotely?',
-        a: 'Yes. Most of our work is delivered remotely for clients in Mumbai and across India. Calls, screen shares, WhatsApp and shared project updates keep the process clear.',
+        a: 'Yes. Most of our work is delivered remotely for clients in Mumbai, across India and internationally. Calls, screen shares, WhatsApp and shared project updates keep the process clear.',
       },
       {
         q: 'Do you build Shopify stores and apps for Mumbai brands?',
@@ -563,13 +563,13 @@ export const locationPages = [
 
 export const aboutPage = {
   slug: 'about',
-  metaTitle: 'About ZS Tech | Web & Software Studio in Hyderabad',
+  metaTitle: 'About ZS Tech | Hyderabad & Mumbai Studio',
   metaDescription:
-    'ZS Tech is a Hyderabad web development and custom software studio led by Shaikh Zeeshan. We build websites, apps, extensions and systems for growing businesses.',
+    'ZS Tech is a web development and custom software studio led by Shaikh Zeeshan. We work with businesses in Hyderabad, Mumbai, across India and internationally.',
   kicker: 'About',
   h1: 'A digital studio built for practical business problems',
   lead:
-    'ZS Tech is a web development and custom software studio based in Hyderabad, India. We help small businesses look credible online and run better behind the scenes.',
+    'ZS Tech is a web development and custom software studio based in Hyderabad, India. We help businesses in Hyderabad, Mumbai, across India and internationally look credible online and run better behind the scenes.',
   sections: [
     {
       h2: 'Why ZS Tech exists',
@@ -594,7 +594,7 @@ export const aboutPage = {
   ],
   facts: [
     ['Based in', 'Hyderabad, Telangana, India'],
-    ['Serving', 'Hyderabad, Mumbai and businesses across India'],
+    ['Serving', 'Hyderabad, Mumbai, across India and international clients'],
     ['Founded by', 'Shaikh Zeeshan'],
     ['Services', 'Websites, apps, extensions, custom systems, social media and SEO'],
     ['Reply time', 'Within 24 hours'],

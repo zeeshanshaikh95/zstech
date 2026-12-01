@@ -86,7 +86,7 @@ export default function Contact({ contact }) {
                   <InstagramIcon /><span className="lbl">Instagram</span>{contact?.instagramHandle ?? '@zstech10'}
                 </a>
                 <span className="contact-row">
-                  <PinIcon /><span className="lbl">Based in</span>{contact?.cities ?? 'Hyderabad · Mumbai'}
+                  <PinIcon /><span className="lbl">Serving</span>{contact?.cities ?? 'Hyderabad · Mumbai · India & worldwide'}
                 </span>
               </div>
             </div>

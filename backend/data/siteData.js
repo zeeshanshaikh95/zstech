@@ -216,7 +216,7 @@ export const faq = [
   { q: 'Do you use templates?', a: 'Never. Every website, app, extension and system is designed and coded from scratch around your business. Templates are how businesses end up looking identical — we exist to make yours unforgettable.' },
   { q: 'Can you extend the tools we already use?', a: 'Yes. We build browser extensions, Shopify and WordPress plugins, and add-ons that connect to your existing software — plus integrations with WhatsApp, payments, Google Sheets, email and more.' },
   { q: 'Will it work on mobile?', a: 'Absolutely. Every build is mobile-first, so websites and apps look sharp and load fast on phones, tablets and desktops alike.' },
-  { q: 'Where are you based and who do you work with?', a: 'ZS Tech is based in Hyderabad, Telangana, India, and works with small businesses in Hyderabad, Mumbai and across India. Most projects are delivered remotely, with calls, screen shares and WhatsApp updates throughout.' },
+  { q: 'Where are you based and who do you work with?', a: 'ZS Tech is based in Hyderabad, Telangana, India, and works with businesses in Hyderabad, Mumbai, across India and internationally. Most projects are delivered remotely, with calls, screen shares and WhatsApp updates throughout.' },
   { q: 'Can you take over or improve an existing project?', a: 'Yes. We can audit, fix, redesign or extend an existing website, app or system — and we will tell you honestly if a rebuild is the better call.' },
   { q: 'What happens after launch?', a: 'We stay with you after launch with support and maintenance plans. You can request changes, new features or a next phase anytime, and we will handle them fast.' },
   { q: 'How do we get started?', a: 'Send a message on WhatsApp, email zstech103@gmail.com or use the contact form. We reply within 24 hours, set up a free discovery call and share a fixed-price plan with a timeline before any work begins.' },
@@ -242,7 +242,7 @@ export const contact = {
   whatsapp: 'https://wa.me/919869706422',
   instagram: 'https://instagram.com/zstech10',
   instagramHandle: '@zstech10',
-  cities: 'Hyderabad · Mumbai · India',
+  cities: 'Hyderabad · Mumbai · India & worldwide',
 };
 
 export const heroStats = [

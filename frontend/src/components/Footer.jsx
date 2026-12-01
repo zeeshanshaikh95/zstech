@@ -50,8 +50,9 @@ export default function Footer({ contact }) {
               <span className="brand-name">ZS <span>Tech</span></span>
             </a>
             <p>
-              ZS Tech is a digital studio in Hyderabad building websites, apps,
-              extensions and custom systems for businesses across India.
+              ZS Tech is a digital studio building websites, apps, extensions
+              and custom systems for businesses in Hyderabad, Mumbai, across
+              India and internationally.
             </p>
             <div className="foot-social">
               {socials.map((s) => (
@@ -90,7 +91,7 @@ export default function Footer({ contact }) {
             <a href={contact?.instagram ?? 'https://instagram.com/zstech10'} target="_blank" rel="noopener noreferrer">
               {contact?.instagramHandle ?? '@zstech10'}
             </a>
-            <span>{contact?.cities ?? 'Hyderabad · Mumbai · India'}</span>
+            <span>{contact?.cities ?? 'Hyderabad · Mumbai · India & worldwide'}</span>
             {locationPages.map((location) => (
               <a key={location.slug} href={`/locations/${location.slug}/`}>
                 {location.nav} web development

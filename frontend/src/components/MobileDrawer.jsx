@@ -60,7 +60,7 @@ export default function MobileDrawer({ open, onClose, contact }) {
           <div className="drawer-contact">
             <a href={`mailto:${contact?.email ?? 'zstech103@gmail.com'}`}>{contact?.email ?? 'zstech103@gmail.com'}</a>
             <a href={`tel:${contact?.phoneRaw ?? '+919869706422'}`}>{contact?.phone ?? '+91 98697 06442'}</a>
-            <span>{contact?.cities ?? 'Hyderabad · Mumbai'}</span>
+            <span>{contact?.cities ?? 'Hyderabad · Mumbai · India & worldwide'}</span>
           </div>
         </div>
       </div>

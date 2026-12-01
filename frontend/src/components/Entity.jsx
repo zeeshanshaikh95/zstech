@@ -7,7 +7,7 @@ export default function Entity({ contact }) {
         <Reveal>
           <span className="kicker">About ZS Tech</span>
           <h2 className="sec-title" id="entity-title">
-            A Hyderabad digital studio for{' '}
+            A digital studio for{' '}
             <span className="serif">growing businesses.</span>
           </h2>
         </Reveal>
@@ -16,8 +16,8 @@ export default function Entity({ contact }) {
           <p>
             ZS Tech is a web development and custom software studio based in
             Hyderabad, Telangana, India. We build websites, business apps,
-            browser extensions and custom systems for small businesses in
-            Hyderabad, Mumbai and across India.
+            browser extensions and custom systems for businesses in Hyderabad,
+            Mumbai, across India and internationally.
           </p>
           <p>
             Led by Shaikh Zeeshan, we work as an extension of your team — from
@@ -33,7 +33,8 @@ export default function Entity({ contact }) {
             <li>
               <b>Serving</b>
               <a href="/locations/hyderabad/">Hyderabad</a>,{' '}
-              <a href="/locations/mumbai/">Mumbai</a> &amp; across India
+              <a href="/locations/mumbai/">Mumbai</a>, across India &amp;
+              worldwide
             </li>
             <li>
               <b>What we build</b>
@@ -41,7 +42,7 @@ export default function Entity({ contact }) {
             </li>
             <li>
               <b>Reply time</b>
-              Within 24 hours, {contact?.cities ?? 'Hyderabad · Mumbai · India'}
+              Within 24 hours, {contact?.cities ?? 'Hyderabad · Mumbai · India & worldwide'}
             </li>
           </ul>
 
