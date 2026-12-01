@@ -65,6 +65,7 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 88px;
+  scrollbar-gutter: stable;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -346,10 +347,8 @@ button {
 }
 
 .nav.scrolled {
-  background: rgba(6, 10, 17, 0.82);
+  background: rgba(6, 10, 17, 0.97);
   border-bottom-color: var(--line);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
 }
 
 .nav-inner {
@@ -648,7 +647,6 @@ button {
   border-radius: 50%;
   background: var(--green);
   box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.14);
-  animation: pulseDot 2.4s ease-in-out infinite;
 }
 
 .hero-title {
@@ -663,37 +661,9 @@ button {
   font-size: 1.1em;
   line-height: 0.9;
   background: linear-gradient(100deg, #6fe6ff 0%, #2493ff 42%, #6fe6ff 100%);
-  background-size: 220% 100%;
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: gradientShift 7s linear infinite;
-}
-
-@keyframes pulseDot {
-  0%,
-  100% {
-    box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.14);
-  }
-  50% {
-    box-shadow: 0 0 0 5px rgba(74, 222, 128, 0.05);
-  }
-}
-
-@keyframes pulseCyan {
-  0%,
-  100% {
-    box-shadow: 0 0 0 3px rgba(111, 230, 255, 0.14);
-  }
-  50% {
-    box-shadow: 0 0 0 5px rgba(111, 230, 255, 0.05);
-  }
-}
-
-@keyframes gradientShift {
-  to {
-    background-position: 220% 0;
-  }
 }
 
 .hero-sub {
@@ -1365,7 +1335,6 @@ button {
   border-radius: 50%;
   background: var(--accent-text);
   box-shadow: 0 0 0 3px rgba(111, 230, 255, 0.12);
-  animation: pulseCyan 2.2s ease-in-out infinite;
 }
 
 .flow-svg {
@@ -1419,7 +1388,6 @@ button {
 
 .flow-dot {
   fill: var(--accent-text);
-  filter: url(#flowGlow);
 }
 
 @keyframes flowRing {
@@ -1481,6 +1449,7 @@ button {
   overflow: hidden;
   cursor: pointer;
   text-align: left;
+  contain: layout paint;
 }
 
 .work-open {
@@ -1499,6 +1468,7 @@ button {
 
 .work-card:hover {
   transform: translateY(-2px);
+  background: var(--surface);
 }
 
 .work-media {
@@ -1514,11 +1484,11 @@ button {
 }
 
 .work-card .preview {
-  transition: transform 0.35s var(--ease);
+  transition: none;
 }
 
 .work-card:hover .preview {
-  transform: translateY(-3px);
+  transform: none;
 }
 
 .work-body {
@@ -1817,10 +1787,8 @@ button {
 .modal-bg {
   position: absolute;
   inset: 0;
-  background: rgba(4, 4, 6, 0.72);
-  -webkit-backdrop-filter: blur(6px);
-  backdrop-filter: blur(6px);
-  animation: fade 0.2s ease both;
+  background: rgba(2, 5, 10, 0.88);
+  animation: fade 0.18s ease both;
 }
 
 .modal-box {
@@ -1828,11 +1796,14 @@ button {
   width: min(860px, 100%);
   max-height: 88vh;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  contain: layout paint;
   border: 1px solid var(--line-2);
   border-radius: 18px;
   background: var(--surface);
   box-shadow: 0 40px 100px rgba(0, 0, 0, 0.7);
-  animation: pop 0.25s var(--ease) both;
+  animation: pop 0.22s var(--ease) both;
 }
 
 .modal-box:focus {
@@ -2221,7 +2192,6 @@ button {
   height: 4px;
   border-radius: 50%;
   background: var(--green);
-  animation: pulseDot 2s ease-in-out infinite;
 }
 
 .plan-card {

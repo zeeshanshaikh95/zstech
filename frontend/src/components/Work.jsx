@@ -1,9 +1,9 @@
-import { useCallback, useState } from 'react';
+import { memo, useCallback, useState } from 'react';
 import Reveal from './Reveal.jsx';
 import ProjectArt, { projectTheme } from './ProjectArt.jsx';
 import ProjectModal from './ProjectModal.jsx';
 
-function WorkCard({ project, onOpen, delay }) {
+const WorkCard = memo(function WorkCard({ project, onOpen, delay }) {
   const theme = projectTheme(project.id);
 
   return (
@@ -38,7 +38,7 @@ function WorkCard({ project, onOpen, delay }) {
       </article>
     </Reveal>
   );
-}
+});
 
 export default function Work({ projects, contact }) {
   const [active, setActive] = useState(null);
