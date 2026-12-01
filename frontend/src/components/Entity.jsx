@@ -5,24 +5,24 @@ export default function Entity({ contact }) {
     <section id="about" className="section entity" aria-labelledby="entity-title">
       <div className="wrap entity-grid">
         <Reveal>
-          <span className="kicker">About ZS Tech</span>
+          <span className="kicker">The people behind the story</span>
           <h2 className="sec-title" id="entity-title">
-            A digital studio for{' '}
-            <span className="serif">growing businesses.</span>
+            A small studio with a{' '}
+            <span className="serif">long attention span.</span>
           </h2>
         </Reveal>
 
         <Reveal delay={80} className="entity-copy">
           <p>
-            ZS Tech is a web development and custom software studio based in
-            Hyderabad, Telangana, India. We build websites, business apps,
-            browser extensions and custom systems for businesses in Hyderabad,
-            Mumbai, across India and internationally.
+            ZS Tech is led by Shaikh Zeeshan, a developer who would rather
+            understand your business than sell you a template. We are based in
+            Hyderabad and work with businesses in Mumbai, across India and
+            internationally.
           </p>
           <p>
-            Led by Shaikh Zeeshan, we work as an extension of your team — from
-            the first wireframe to launch, training and ongoing support. No
-            templates, no bloated retainers and no jargon.
+            You will not be passed to an account manager or a hidden team. The
+            person who scopes your project is the person who builds it — from the
+            first wireframe to launch, training and ongoing support.
           </p>
 
           <ul className="entity-facts">

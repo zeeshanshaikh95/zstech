@@ -8,10 +8,10 @@ export default function FAQ({ faq, contact }) {
     <section className="section section--soft" aria-label="Frequently asked questions">
       <div className="wrap faq-layout">
         <Reveal className="faq-aside">
-          <span className="kicker">Questions</span>
+          <span className="kicker">Before you ask</span>
           <h2 className="sec-title">
-            Good to<br />
-            <span className="serif">know.</span>
+            The things every<br />
+            <span className="serif">owner asks.</span>
           </h2>
           <p>
             Still unsure about something? Send a message — we usually reply

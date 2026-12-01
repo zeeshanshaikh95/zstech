@@ -50,15 +50,15 @@ export default function Work({ projects, contact, standalone = false }) {
         {!standalone ? (
           <Reveal className="sec-head sec-head--split">
             <div>
-              <span className="kicker">Selected work</span>
+              <span className="kicker">Chapter 03 · The proof</span>
               <h2 className="sec-title">
-                Real projects,<br />
-                <span className="serif">real results.</span>
+                Real businesses.<br />
+                <span className="serif">Real before-and-after.</span>
               </h2>
             </div>
             <p className="sec-sub">
-              Recent website builds for local businesses. App and system case
-              studies are available on request — open any card for the full story.
+              A salon in Mira Road. A dietitian in Hyderabad. A beauty brand that
+              went from 4k to 50k monthly views. Open any card for the full story.
             </p>
           </Reveal>
         ) : null}

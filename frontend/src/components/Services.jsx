@@ -59,16 +59,16 @@ export default function Services({ services, standalone = false }) {
         {!standalone ? (
           <Reveal className="sec-head sec-head--split">
             <div>
-              <span className="kicker">What we do</span>
+              <span className="kicker">Chapter 01 · The front door</span>
               <h2 className="sec-title">
-                One team for the whole<br />
-                <span className="serif">digital side.</span>
+                Make it easy<br />
+                to <span className="serif">choose you.</span>
               </h2>
             </div>
             <p className="sec-sub">
-              Websites, apps, extensions, custom systems, social media and SEO —
-              designed and built around how your business actually works. Never
-              a template.
+              Your website, app or store is the first impression. We make it
+              clear, fast and impossible to ignore — so the right customer knows
+              they are in the right place.
             </p>
           </Reveal>
         ) : null}

@@ -7,15 +7,15 @@ export default function Process({ steps, standalone = false }) {
         {!standalone ? (
           <Reveal className="sec-head sec-head--split">
             <div>
-              <span className="kicker">How it works</span>
+              <span className="kicker">Chapter 05 · The path</span>
               <h2 className="sec-title">
                 From first call<br />
                 to <span className="serif">live.</span>
               </h2>
             </div>
             <p className="sec-sub">
-              A clear four-step process. You always know what is happening,
-              what comes next, and when it ships.
+              No black boxes. No vanishing acts. A clear four-step path, with
+              you approving every turn.
             </p>
           </Reveal>
         ) : null}

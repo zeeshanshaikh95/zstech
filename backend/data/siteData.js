@@ -195,10 +195,10 @@ export const processSteps = [
 ];
 
 export const stats = [
-  { value: 20, suffix: '+', label: 'Projects Delivered' },
-  { value: 15, suffix: '+', label: 'Happy Clients' },
-  { value: 99, suffix: '%', label: 'Uptime Rate' },
-  { value: 2, suffix: '', label: 'Cities Served' },
+  { value: 20, suffix: '+', label: 'Projects delivered' },
+  { value: 15, suffix: '+', label: 'Businesses helped' },
+  { value: 50, suffix: 'k', label: 'Monthly views for Glow' },
+  { value: 24, suffix: 'h', label: 'Reply time' },
 ];
 
 export const testimonials = [
@@ -223,8 +223,8 @@ export const faq = [
 ];
 
 export const marqueeItems = [
-  'WE BUILD', 'WEBSITES', 'APPS', 'SYSTEMS', 'EXTENSIONS', 'THAT WORK',
-  'SOCIAL MEDIA', 'AUTOMATION', 'SEO-FRIENDLY', 'FAST', 'SCALABLE',
+  'LESS CHASING', 'MORE CLOSING', 'LESS ADMIN', 'MORE MOMENTUM',
+  'ONE TEAM', 'NO TEMPLATES', 'BUILT AROUND YOU', 'BUILT TO LAST',
 ];
 
 export const altMarqueeItems = [

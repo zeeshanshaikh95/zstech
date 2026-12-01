@@ -23,15 +23,15 @@ export default function Social({ social, standalone = false }) {
         <div className="social-copy">
           {!standalone ? (
             <>
-              <span className="kicker">Social media</span>
+              <span className="kicker">Chapter 04 · The momentum</span>
               <h2 className="sec-title">
-                Your socials,<br />
-                <span className="serif">handled.</span>
+                Stay in the story<br />
+                <span className="serif">after they leave.</span>
               </h2>
               <p className="sec-sub">
-                A website or app gets people to your door. Social keeps you in
-                their feed. We plan, create and post the whole thing — with polished
-                video editing that actually moves views.
+                A website gets them to your door. Social keeps you in their feed.
+                We plan, create and post the whole thing — with polished video
+                editing that actually moves views.
               </p>
             </>
           ) : null}

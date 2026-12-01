@@ -66,15 +66,15 @@ export default function Contact({ contact, standalone = false }) {
             <div className="contact-copy">
               {!standalone ? (
                 <>
-                  <span className="kicker">Get in touch</span>
+                  <span className="kicker">The next chapter</span>
                   <h2 className="sec-title">
-                    Let&apos;s build what<br />
-                    <span className="serif">your business needs.</span>
+                    Let&apos;s make your business<br />
+                    <span className="serif">easier to run.</span>
                   </h2>
                   <p>
-                    Tell us about the website, app or system you have in mind and we
-                    will reply within 24 hours with ideas, a timeline and a fixed
-                    price. No pressure, no jargon.
+                    Tell us what is leaking time, where enquiries get lost, or
+                    what you want to launch next. We reply within 24 hours with a
+                    clear next step — not a sales pitch.
                   </p>
                 </>
               ) : (

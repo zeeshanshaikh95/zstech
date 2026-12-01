@@ -3,11 +3,13 @@ import { homeMeta } from '../data/pages.js';
 import usePageSeo from '../lib/usePageSeo.js';
 
 import Hero from '../components/Hero.jsx';
-import Clients from '../components/Clients.jsx';
 import Marquee from '../components/Marquee.jsx';
+import StoryProblem from '../components/StoryProblem.jsx';
+import StoryShift from '../components/StoryShift.jsx';
 import Services from '../components/Services.jsx';
 import Systems from '../components/Systems.jsx';
 import Work from '../components/Work.jsx';
+import Clients from '../components/Clients.jsx';
 import Social from '../components/Social.jsx';
 import Process from '../components/Process.jsx';
 import Stats from '../components/Stats.jsx';
@@ -23,11 +25,13 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <Clients />
       <Marquee items={siteData.marqueeItems} />
+      <StoryProblem />
+      <StoryShift />
       <Services services={siteData.services} />
       <Systems systems={siteData.systems} />
       <Work projects={siteData.projects} contact={contact} />
+      <Clients />
       <Social social={siteData.socialMedia} />
       <Process steps={siteData.processSteps} />
       <Stats stats={siteData.stats} />

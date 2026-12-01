@@ -40,15 +40,14 @@ export default function Testimonials({ testimonials }) {
       <div className="wrap">
         <Reveal className="sec-head sec-head--split">
           <div>
-            <span className="kicker">Client love</span>
+            <span className="kicker">Chapter 06 · The people</span>
             <h2 className="sec-title">
-              Trusted by real<br />
-              <span className="serif">businesses.</span>
+              The best part?<br />
+              <span className="serif">They stopped worrying.</span>
             </h2>
           </div>
           <p className="sec-sub">
-            Local businesses, real results. Here is what it is like to work
-            with us.
+            Real owners, in their own words, on what changed after launch.
           </p>
         </Reveal>
 

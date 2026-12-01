@@ -51,16 +51,16 @@ export default function Systems({ systems, standalone = false }) {
         {!standalone ? (
           <Reveal className="sec-head sec-head--split">
             <div>
-              <span className="kicker">Custom software</span>
+              <span className="kicker">Chapter 02 · The back office</span>
               <h2 className="sec-title">
-                Systems built around<br />
-                <span className="serif">your business.</span>
+                Make the busywork<br />
+                <span className="serif">disappear.</span>
               </h2>
             </div>
             <p className="sec-sub">
-              Off-the-shelf tools force you to work their way. We build the
-              booking, CRM, inventory, billing and automation systems your team
-              actually needs — connected to the tools you already use.
+              Bookings, leads, stock, invoices and follow-ups — connected in one
+              system your team will actually use. No more copy-paste, no more
+              end-of-day admin.
             </p>
           </Reveal>
         ) : null}

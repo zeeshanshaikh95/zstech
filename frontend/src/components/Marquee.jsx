@@ -10,7 +10,7 @@ export default function Marquee({ items = [] }) {
   );
 
   return (
-    <div className="marquee" aria-label="What we build">
+    <div className="marquee" aria-label="What changes when the pieces connect">
       <div className="marquee-track">
         {group()}
         {group(true)}

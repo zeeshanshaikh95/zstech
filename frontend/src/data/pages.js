@@ -14,7 +14,7 @@ export const homeMeta = {
   path: '/',
   title: 'Web Development, Apps & Software in Hyderabad & Mumbai | ZS Tech',
   description:
-    'ZS Tech builds custom websites, business apps, extensions and software systems for businesses in Hyderabad, Mumbai, across India and internationally.',
+    'ZS Tech builds the websites, systems and social presence that carry the digital weight for businesses in Hyderabad, Mumbai, across India and internationally.',
 };
 
 export const servicePages = [
