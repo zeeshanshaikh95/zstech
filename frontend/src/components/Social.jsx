@@ -15,6 +15,7 @@ const TILES = [
 export default function Social({ social }) {
   const items = social?.items ?? [];
   const plan = social?.plan ?? [];
+  const results = social?.results ?? [];
 
   return (
     <section id="social" className="section">
@@ -27,8 +28,8 @@ export default function Social({ social }) {
           </h2>
           <p className="sec-sub">
             A website or app gets people to your door. Social keeps you in
-            their feed. We plan, create and post the whole thing — so your
-            brand shows up every week without you touching it.
+            their feed. We plan, create and post the whole thing — with polished
+            video editing that actually moves views.
           </p>
 
           <div className="social-list">
@@ -90,6 +91,37 @@ export default function Social({ social }) {
           </div>
         </Reveal>
       </div>
+
+      {results.length ? (
+        <div className="wrap">
+          <Reveal className="social-results" delay={120}>
+            <div className="social-results-head">
+              <div>
+                <span className="kicker">Recent results</span>
+                <h3>Views that actually moved.</h3>
+              </div>
+              <p>
+                Real accounts, real content systems — not vanity metrics.
+              </p>
+            </div>
+
+            <div className="social-results-grid">
+              {results.map((result) => (
+                <article className="social-result-card" key={result.client}>
+                  <span className="sr-client">{result.client}</span>
+                  <strong className="sr-value">{result.value}</strong>
+                  <span className="sr-label">{result.label}</span>
+                  <span className="sr-period">{result.period}</span>
+                  <p>{result.detail}</p>
+                  <div className="sr-tags">
+                    {result.tags.map((tag) => <span key={tag}>{tag}</span>)}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </Reveal>
+        </div>
+      ) : null}
     </section>
   );
 }

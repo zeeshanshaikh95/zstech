@@ -286,6 +286,26 @@ export const systems = [
 ];
 
 export const socialMedia = {
+  results: [
+    {
+      client: 'Glow by Parveen',
+      value: '4k → 50k',
+      label: 'monthly views',
+      period: '3 months · 12.5× growth',
+      detail:
+        'A consistent reels and editing system took monthly views from 4,000 to 50,000 in three months — with polished video editing that still feels like the brand.',
+      tags: ['Reels', 'Video editing', 'Content plan'],
+    },
+    {
+      client: 'Blue Miror',
+      value: 'Ongoing',
+      label: 'social media management',
+      period: 'Aesthetic clinic + luxury salon',
+      detail:
+        'Content, editing and posting for both sides of Blue Miror — the aesthetic clinic and the luxury salon — under one calm, premium brand voice.',
+      tags: ['Clinic', 'Salon', 'Content'],
+    },
+  ],
   items: [
     {
       num: '01',

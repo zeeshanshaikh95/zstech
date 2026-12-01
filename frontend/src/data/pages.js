@@ -326,8 +326,8 @@ export const servicePages = [
         detail: 'Reels, carousels and stories designed to look like your brand.',
       },
       {
-        title: 'Posting & community',
-        detail: 'Scheduled publishing, comment replies and real enquiries passed to you.',
+        title: 'Results that move',
+        detail: '4k → 50k monthly views for Glow by Parveen in 3 months.',
       },
     ],
     sections: [
@@ -343,6 +343,13 @@ export const servicePages = [
         body: [
           'A typical plan includes 12 posts, 4 reels and 8 stories, plus copywriting, design, editing, publishing, comment and DM replies, and a monthly report on reach, saves and enquiries.',
           'Need more volume or ad creative? We scale the plan without changing the process.',
+        ],
+      },
+      {
+        h2: 'Recent results',
+        body: [
+          'For Glow by Parveen, we handled content and polished video editing for three months and grew monthly views from 4,000 to 50,000 — a 12.5× increase.',
+          'We also manage social media for Blue Miror, an aesthetic clinic and luxury salon in Mira Road East, covering content and editing for both sides of the brand.',
         ],
       },
       {
@@ -370,6 +377,10 @@ export const servicePages = [
       {
         q: 'Can you work with our in-house team?',
         a: 'Yes. We can own the whole channel or handle only strategy, design or editing while your team publishes. The scope is flexible.',
+      },
+      {
+        q: 'What results have you achieved with social media?',
+        a: 'For Glow by Parveen we grew monthly views from 4,000 to 50,000 in three months through a consistent reels and video-editing system. We also manage social media for Blue Miror, an aesthetic clinic and luxury salon.',
       },
       {
         q: 'How soon will we see results?',
