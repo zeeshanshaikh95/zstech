@@ -66,9 +66,8 @@ export default function Services({ services, standalone = false }) {
               </h2>
             </div>
             <p className="sec-sub">
-              Your website, app or store is the first impression. We make it
-              clear, fast and impossible to ignore — so the right customer knows
-              they are in the right place.
+              Clear, fast, impossible to ignore. The right customer knows they
+              are in the right place.
             </p>
           </Reveal>
         ) : null}

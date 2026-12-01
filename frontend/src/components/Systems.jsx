@@ -58,9 +58,8 @@ export default function Systems({ systems, standalone = false }) {
               </h2>
             </div>
             <p className="sec-sub">
-              Bookings, leads, stock, invoices and follow-ups — connected in one
-              system your team will actually use. No more copy-paste, no more
-              end-of-day admin.
+              Bookings, leads, stock and invoices — connected in one system your
+              team will actually use.
             </p>
           </Reveal>
         ) : null}

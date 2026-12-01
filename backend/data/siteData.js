@@ -188,10 +188,10 @@ export const projects = [
 ];
 
 export const processSteps = [
-  { num: '01', kick: 'Discovery', title: 'We Listen', detail: 'Your goals, customers, workflows and the tools you already use — we dig deep to understand what success looks like for your business.' },
-  { num: '02', kick: 'Design', title: 'We Design', detail: 'Custom wireframes and visuals for your website, app or system — mapped around real tasks and real people, not a template.' },
-  { num: '03', kick: 'Build', title: 'We Build', detail: 'Clean, fast, SEO-ready code for web, mobile, extensions and back-office systems — with buttery interactions and mobile-first precision.' },
-  { num: '04', kick: 'Launch', title: 'We Grow', detail: 'Launch, train your team, measure and refine. We stay on board to support, improve and scale what we built together.' },
+  { num: '01', kick: 'Discovery', title: 'We Listen', detail: 'Your goals, customers, workflow and current tools — so we know what success looks like.' },
+  { num: '02', kick: 'Design', title: 'We Design', detail: 'Wireframes and visuals mapped to real tasks and real people — never a template.' },
+  { num: '03', kick: 'Build', title: 'We Build', detail: 'Clean, fast, SEO-ready code for web, mobile, extensions and back office.' },
+  { num: '04', kick: 'Launch', title: 'We Grow', detail: 'Launch, train your team, measure and refine — then keep improving.' },
 ];
 
 export const stats = [
@@ -310,22 +310,22 @@ export const socialMedia = {
     {
       num: '01',
       title: 'Strategy & calendar',
-      detail: 'A monthly content plan mapped to your offers, launches and season — so you are never posting for the sake of it.',
+      detail: 'A monthly plan mapped to your offers, launches and season.',
     },
     {
       num: '02',
       title: 'Content & design',
-      detail: 'Reels, carousels and stories designed to look like your brand, not a template. We handle the shooting brief, copy and edits.',
+      detail: 'Reels, carousels and stories that look like your brand. We handle the brief, copy and edits.',
     },
     {
       num: '03',
       title: 'Posting & community',
-      detail: 'We publish on schedule, reply to comments and answer DMs — and pass every real enquiry straight to you.',
+      detail: 'We publish, reply to comments and DMs, and pass real enquiries to you.',
     },
     {
       num: '04',
       title: 'Monthly reporting',
-      detail: 'A clear read on reach, saves and enquiries, plus what we are changing next month. No vanity metrics.',
+      detail: 'Reach, saves and enquiries — plus what we change next month.',
     },
   ],
   plan: [

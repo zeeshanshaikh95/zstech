@@ -58,8 +58,8 @@ export default function Hero() {
           </h1>
 
           <p className="hero-sub">
-            Websites, systems and social media that carry the digital weight —
-            so you can get back to the work only you can do.
+            Websites, systems and social that carry the digital weight — so you
+            can get back to the work only you can do.
           </p>
 
           <div className="hero-actions">
@@ -77,6 +77,13 @@ export default function Hero() {
             <li><Check /> Social that stays</li>
             <li><Check /> One team, start to finish</li>
           </ul>
+
+          <a className="scroll-cue" href="#story">
+            <span className="scroll-cue-track" aria-hidden="true">
+              <span className="scroll-cue-dot" />
+            </span>
+            Scroll to the story
+          </a>
         </div>
 
         <div className="day" role="img" aria-label="A calm business day running on ZS Tech systems: an enquiry is booked, a quote is opened, a payment is received, a reel is published, and the laptop is closed">
@@ -98,8 +105,12 @@ export default function Hero() {
           </div>
 
           <ul className="day-list">
-            {DAY.map((item) => (
-              <li key={item.time} className={`day-row ${item.calm ? 'day-row--calm' : ''}`}>
+            {DAY.map((item, index) => (
+              <li
+                key={item.time}
+                className={`day-row ${item.calm ? 'day-row--calm' : ''}`}
+                style={{ animationDelay: `${420 + index * 90}ms` }}
+              >
                 <span className="day-time">{item.time}</span>
                 <span className="day-dot" aria-hidden="true" />
                 <span className="day-copy">

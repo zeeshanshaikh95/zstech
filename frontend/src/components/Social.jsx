@@ -29,9 +29,8 @@ export default function Social({ social, standalone = false }) {
                 <span className="serif">after they leave.</span>
               </h2>
               <p className="sec-sub">
-                A website gets them to your door. Social keeps you in their feed.
-                We plan, create and post the whole thing — with polished video
-                editing that actually moves views.
+                A website gets them to the door. Social keeps you in their feed.
+                We plan, create and post the whole thing.
               </p>
             </>
           ) : null}

@@ -57,8 +57,8 @@ export default function Work({ projects, contact, standalone = false }) {
               </h2>
             </div>
             <p className="sec-sub">
-              A salon in Mira Road. A dietitian in Hyderabad. A beauty brand that
-              went from 4k to 50k monthly views. Open any card for the full story.
+              A salon in Mira Road. A dietitian in Hyderabad. A beauty brand from
+              4k to 50k views.
             </p>
           </Reveal>
         ) : null}

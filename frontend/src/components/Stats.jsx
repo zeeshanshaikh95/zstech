@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import Reveal from './Reveal.jsx';
 
 const reduceMotion = () =>
   typeof window !== 'undefined' &&
@@ -71,7 +72,7 @@ export default function Stats({ stats }) {
       <div className="wrap" style={{ paddingTop: '40px', paddingBottom: '40px' }}>
         <div className="stats-grid" ref={ref}>
           {stats.map((stat, i) => (
-            <div className="reveal" key={stat.label}>
+            <Reveal key={stat.label} delay={i * 80}>
               <div className="stat">
                 <span className="sn">
                   {finished ? stat.value : values[i]}
@@ -79,7 +80,7 @@ export default function Stats({ stats }) {
                 </span>
                 <span className="sl">{stat.label}</span>
               </div>
-            </div>
+            </Reveal>
           ))}
         </div>
       </div>

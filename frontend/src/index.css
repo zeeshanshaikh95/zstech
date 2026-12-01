@@ -3344,10 +3344,111 @@ button {
   color: var(--green);
 }
 
-/* ---------- layout wrapper ---------- */
+/* ---------- scroll reveal ---------- */
 
-/* `.reveal` is only a hook for layout selectors (grid children etc.);
-   content is always visible and uses the element's natural display. */
+.reveal {
+  --reveal-x: 0px;
+  --reveal-y: 26px;
+  --reveal-scale: 1;
+  opacity: 0;
+  transform: translate3d(var(--reveal-x), var(--reveal-y), 0) scale(var(--reveal-scale));
+  transition:
+    opacity 0.7s var(--ease),
+    transform 0.8s var(--ease),
+    filter 0.8s var(--ease);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.reveal:not(.is-visible) {
+  will-change: opacity, transform;
+}
+
+.reveal--left {
+  --reveal-x: -34px;
+  --reveal-y: 0px;
+}
+
+.reveal--right {
+  --reveal-x: 34px;
+  --reveal-y: 0px;
+}
+
+.reveal--zoom {
+  --reveal-y: 0px;
+  --reveal-scale: 0.94;
+}
+
+.reveal--blur {
+  --reveal-y: 18px;
+  filter: blur(8px);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+/* The animation is only enabled when JS is available. */
+html:not(.js) .reveal {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+/* ---------- scroll cue ---------- */
+
+.scroll-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  color: var(--dim);
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: color 0.25s ease;
+}
+
+.scroll-cue:hover {
+  color: var(--accent-text);
+}
+
+.scroll-cue-track {
+  position: relative;
+  display: block;
+  width: 18px;
+  height: 28px;
+  border: 1px solid var(--line-2);
+  border-radius: 999px;
+}
+
+.scroll-cue-dot {
+  position: absolute;
+  left: 50%;
+  top: 5px;
+  width: 3px;
+  height: 5px;
+  margin-left: -1.5px;
+  border-radius: 999px;
+  background: var(--accent-text);
+  animation: cue-scroll 1.8s var(--ease) infinite;
+}
+
+@keyframes cue-scroll {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  70% {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  100% {
+    opacity: 0;
+  }
+}
 
 /* ---------- responsive ---------- */
 
@@ -3776,7 +3877,17 @@ button {
   background: #08111b;
   box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55);
   overflow: hidden;
-  animation: rise 0.7s var(--ease) 0.08s both;
+  animation: rise 0.7s var(--ease) 0.08s both, day-float 8s ease-in-out 1.2s infinite;
+}
+
+@keyframes day-float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -7px;
+  }
 }
 
 .day-glow {
@@ -3837,6 +3948,18 @@ button {
   align-items: start;
   padding: 10px 0;
   border-bottom: 1px solid var(--line);
+  animation: day-row-in 0.55s var(--ease) both;
+}
+
+@keyframes day-row-in {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 .day-row:last-child {
@@ -3954,46 +4077,64 @@ button {
   border-top: 1px solid var(--line);
 }
 
+.scene-list::before {
+  content: "";
+  position: absolute;
+  left: 91px;
+  top: 20px;
+  bottom: 20px;
+  width: 1px;
+  background: linear-gradient(180deg, var(--line-2), rgba(56, 216, 240, 0.2), var(--line));
+}
+
 .scene {
   display: grid;
-  grid-template-columns: 74px 1fr;
-  gap: clamp(16px, 3vw, 32px);
-  padding: 26px 0;
+  grid-template-columns: 54px 42px 1fr;
+  gap: 16px;
+  align-items: start;
+  padding: 20px 0;
   border-bottom: 1px solid var(--line);
+  transition: background-color 0.25s ease;
+}
+
+.scene:hover {
+  background: rgba(255, 255, 255, 0.02);
 }
 
 .scene-time {
-  padding-top: 6px;
+  padding-top: 10px;
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 11.5px;
   letter-spacing: 0.08em;
   color: var(--accent-text);
 }
 
-.scene-copy {
+.scene-icon {
   position: relative;
-  padding-left: 22px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--line-2);
+  border-radius: 12px;
+  background: rgba(56, 216, 240, 0.06);
+  color: var(--accent-text);
+}
+
+.scene-copy h3 {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.scene-copy p {
+  margin-top: 4px;
   color: var(--muted);
-  font-size: clamp(17px, 2vw, 21px);
-  line-height: 1.45;
-  letter-spacing: -0.015em;
+  font-size: 14.5px;
+  line-height: 1.55;
   text-wrap: pretty;
-}
-
-.scene-copy::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.62em;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 0 0 4px var(--accent-soft);
-}
-
-.scene:last-child .scene-copy::before {
-  background: var(--accent-text);
 }
 
 /* ---------- the shift ---------- */
@@ -4077,6 +4218,12 @@ button {
   color: var(--dim);
 }
 
+.shift-col--before .shift-row::before {
+  content: "×";
+  margin-right: 9px;
+  color: #7f92a8;
+}
+
 .shift-col--after .shift-row {
   color: var(--text);
 }
@@ -4104,12 +4251,34 @@ button {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--muted);
+  opacity: 0;
+  transform: translateY(8px);
+  animation: chip-in 0.5s var(--ease) both;
+  animation-delay: var(--chip-delay, 0ms);
+  animation-play-state: paused;
+}
+
+.reveal.is-visible .shift-flow span {
+  animation-play-state: running;
+}
+
+@keyframes chip-in {
+  to {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 .shift-flow i {
   font-style: normal;
   font-size: 13px;
   color: var(--accent-text);
+  opacity: 0;
+  transition: opacity 0.3s ease 0.45s;
+}
+
+.reveal.is-visible .shift-flow i {
+  opacity: 1;
 }
 
 .shift-foot {
@@ -4168,13 +4337,31 @@ button {
   }
 
   .scene {
-    grid-template-columns: 56px 1fr;
-    gap: 12px;
+    grid-template-columns: 44px 34px 1fr;
+    gap: 10px;
   }
 
-  .scene-copy {
-    padding-left: 16px;
-    font-size: 16.5px;
+  .scene-time {
+    padding-top: 8px;
+    font-size: 10px;
+  }
+
+  .scene-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+  }
+
+  .scene-list::before {
+    left: 71px;
+  }
+
+  .scene-copy h3 {
+    font-size: 16px;
+  }
+
+  .scene-copy p {
+    font-size: 13.5px;
   }
 
   .shift-flow {
@@ -4183,5 +4370,113 @@ button {
 
   .shift-flow span {
     font-size: 9.5px;
+  }
+}
+
+/* ---------- story chapter rail ---------- */
+
+.story-rail {
+  position: fixed;
+  right: 14px;
+  top: 50%;
+  z-index: 80;
+  display: none;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  padding: 10px 6px;
+  transform: translateY(-50%);
+}
+
+@media (min-width: 1280px) {
+  .story-rail {
+    display: flex;
+  }
+}
+
+.story-rail a {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 6px 4px;
+  color: var(--dim);
+  opacity: 0.5;
+  transition: opacity 0.25s ease, color 0.25s ease;
+}
+
+.story-rail a:hover,
+.story-rail a:focus-visible {
+  opacity: 1;
+  color: var(--text);
+}
+
+.story-rail a.active {
+  opacity: 1;
+  color: var(--accent-text);
+}
+
+.sr-num {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.06em;
+}
+
+.sr-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: 0 0 0 3px transparent;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.story-rail a.active .sr-dot {
+  transform: scale(1.6);
+  box-shadow: 0 0 0 4px var(--accent-soft), 0 0 14px rgba(56, 216, 240, 0.5);
+}
+
+.sr-label {
+  max-width: 0;
+  overflow: hidden;
+  opacity: 0;
+  white-space: nowrap;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: max-width 0.35s var(--ease), opacity 0.2s ease;
+}
+
+.story-rail a:hover .sr-label,
+.story-rail a:focus-visible .sr-label {
+  max-width: 140px;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    filter: none;
+    transition: none;
+  }
+
+  .day-row {
+    animation: none;
+  }
+
+  .scroll-cue-dot {
+    animation: none;
+  }
+
+  .shift-flow span {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+
+  .shift-flow i {
+    opacity: 1;
   }
 }

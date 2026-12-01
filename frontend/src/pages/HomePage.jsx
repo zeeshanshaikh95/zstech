@@ -6,6 +6,7 @@ import Hero from '../components/Hero.jsx';
 import Marquee from '../components/Marquee.jsx';
 import StoryProblem from '../components/StoryProblem.jsx';
 import StoryShift from '../components/StoryShift.jsx';
+import StoryRail from '../components/StoryRail.jsx';
 import Services from '../components/Services.jsx';
 import Systems from '../components/Systems.jsx';
 import Work from '../components/Work.jsx';
@@ -24,6 +25,7 @@ export default function HomePage() {
 
   return (
     <>
+      <StoryRail />
       <Hero />
       <Marquee items={siteData.marqueeItems} />
       <StoryProblem />
