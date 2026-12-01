@@ -35,10 +35,14 @@
 ## Key pages
 
 - [Home](https://zstech.space/)
+- [Services](https://zstech.space/services/)
+- [Custom systems](https://zstech.space/systems/)
+- [Selected work](https://zstech.space/work/)
+- [Social media](https://zstech.space/social/)
+- [How we work](https://zstech.space/process/)
+- [Contact](https://zstech.space/contact/)
 - [About ZS Tech](https://zstech.space/about/)
-- [Selected work](https://zstech.space/#work)
 - [Frequently asked questions](https://zstech.space/#faq)
-- [Contact](https://zstech.space/#contact)
 
 ## Preferred citation
 

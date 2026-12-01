@@ -44,24 +44,26 @@ const ICONS = {
   ),
 };
 
-export default function Systems({ systems }) {
+export default function Systems({ systems, standalone = false }) {
   return (
     <section id="systems" className="section">
       <div className="wrap">
-        <Reveal className="sec-head sec-head--split">
-          <div>
-            <span className="kicker">Custom software</span>
-            <h2 className="sec-title">
-              Systems built around<br />
-              <span className="serif">your business.</span>
-            </h2>
-          </div>
-          <p className="sec-sub">
-            Off-the-shelf tools force you to work their way. We build the
-            booking, CRM, inventory, billing and automation systems your team
-            actually needs — connected to the tools you already use.
-          </p>
-        </Reveal>
+        {!standalone ? (
+          <Reveal className="sec-head sec-head--split">
+            <div>
+              <span className="kicker">Custom software</span>
+              <h2 className="sec-title">
+                Systems built around<br />
+                <span className="serif">your business.</span>
+              </h2>
+            </div>
+            <p className="sec-sub">
+              Off-the-shelf tools force you to work their way. We build the
+              booking, CRM, inventory, billing and automation systems your team
+              actually needs — connected to the tools you already use.
+            </p>
+          </Reveal>
+        ) : null}
 
         <div className="sys-grid">
           {systems.map((item, i) => (
@@ -83,7 +85,7 @@ export default function Systems({ systems }) {
               Every lead, booking, payment and report moves through one system
               — no copy-paste, no lost paperwork, no end-of-day admin.
             </p>
-            <a href="#contact" className="btn btn-primary">
+            <a href="/contact/" className="btn btn-primary">
               Map my workflow <span className="arr" aria-hidden="true">→</span>
             </a>
             <p className="flow-note">

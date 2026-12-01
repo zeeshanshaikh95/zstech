@@ -602,8 +602,100 @@ export const aboutPage = {
   ],
 };
 
+export const sectionPages = [
+  {
+    slug: 'services',
+    path: '/services/',
+    nav: 'Services',
+    metaTitle: 'Services | Websites, Apps, Systems & Social | ZS Tech',
+    metaDescription:
+      'Custom websites, business apps, extensions, software systems, social media and SEO for businesses in Hyderabad, Mumbai, across India and internationally.',
+    kicker: 'What we do',
+    h1: 'Services for the whole digital side',
+    lead:
+      'Websites, apps, extensions, custom systems, social media and SEO — one team for everything your business needs online and behind the scenes.',
+  },
+  {
+    slug: 'systems',
+    path: '/systems/',
+    nav: 'Systems',
+    metaTitle: 'Custom Business Systems | CRM, Booking & Automation | ZS Tech',
+    metaDescription:
+      'Custom CRM, booking, inventory, billing, reporting and automation systems for businesses in Hyderabad, Mumbai, across India and internationally.',
+    kicker: 'Custom software',
+    h1: 'Systems built around your business',
+    lead:
+      'Off-the-shelf tools force you to work their way. We build the CRM, booking, inventory, billing and automation systems your team actually needs.',
+  },
+  {
+    slug: 'work',
+    path: '/work/',
+    nav: 'Work',
+    metaTitle: 'Our Work | Websites, Apps & Systems | ZS Tech',
+    metaDescription:
+      'Selected websites, apps and digital projects by ZS Tech for businesses in Hyderabad, Mumbai, across India and internationally.',
+    kicker: 'Selected work',
+    h1: 'Real projects, real results',
+    lead:
+      'Recent website builds for local businesses, with app and system case studies available on request. Open any card for the full story.',
+  },
+  {
+    slug: 'social',
+    path: '/social/',
+    nav: 'Social',
+    metaTitle: 'Social Media Management & Video Editing | ZS Tech',
+    metaDescription:
+      'Social media strategy, reels, video editing, posting and community management for businesses in Hyderabad, Mumbai, across India and internationally.',
+    kicker: 'Social media',
+    h1: 'Your socials, handled',
+    lead:
+      'Content strategy, polished video editing, posting and community management — so your brand shows up every week without you touching it.',
+  },
+  {
+    slug: 'process',
+    path: '/process/',
+    nav: 'Process',
+    metaTitle: 'How We Work | Process, Timelines & Support | ZS Tech',
+    metaDescription:
+      'How ZS Tech delivers websites, apps and custom systems: discovery, design, build and launch, with clear milestones and support after launch.',
+    kicker: 'How it works',
+    h1: 'From first call to live',
+    lead:
+      'A clear four-step process. You always know what is happening, what comes next, and when it ships.',
+  },
+  {
+    slug: 'contact',
+    path: '/contact/',
+    nav: 'Contact',
+    metaTitle: 'Contact ZS Tech | Hyderabad, Mumbai & Worldwide',
+    metaDescription:
+      'Tell ZS Tech about your website, app or custom system. Based in Hyderabad, working with businesses in Mumbai, across India and internationally.',
+    kicker: 'Get in touch',
+    h1: "Let's build what your business needs",
+    lead:
+      'Tell us about the website, app or system you have in mind. We reply within 24 hours with ideas, a timeline and a fixed price.',
+  },
+];
+
+export const findSection = (slug) =>
+  sectionPages.find((page) => page.slug === slug);
+
+export const sectionSeo = (slug) => {
+  const page = findSection(slug);
+  return {
+    title: page.metaTitle,
+    description: page.metaDescription,
+    path: page.path,
+  };
+};
+
 export const routes = [
   { path: '/', ...homeMeta },
+  ...sectionPages.map((page) => ({
+    path: page.path,
+    title: page.metaTitle,
+    description: page.metaDescription,
+  })),
   ...servicePages.map((page) => ({
     path: `/services/${page.slug}/`,
     title: page.metaTitle,

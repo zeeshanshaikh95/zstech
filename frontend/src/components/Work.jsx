@@ -40,26 +40,28 @@ const WorkCard = memo(function WorkCard({ project, onOpen, delay }) {
   );
 });
 
-export default function Work({ projects, contact }) {
+export default function Work({ projects, contact, standalone = false }) {
   const [active, setActive] = useState(null);
   const close = useCallback(() => setActive(null), []);
 
   return (
     <section id="work" className="section section--soft">
       <div className="wrap">
-        <Reveal className="sec-head sec-head--split">
-          <div>
-            <span className="kicker">Selected work</span>
-            <h2 className="sec-title">
-              Real projects,<br />
-              <span className="serif">real results.</span>
-            </h2>
-          </div>
-          <p className="sec-sub">
-            Recent website builds for local businesses. App and system case
-            studies are available on request — open any card for the full story.
-          </p>
-        </Reveal>
+        {!standalone ? (
+          <Reveal className="sec-head sec-head--split">
+            <div>
+              <span className="kicker">Selected work</span>
+              <h2 className="sec-title">
+                Real projects,<br />
+                <span className="serif">real results.</span>
+              </h2>
+            </div>
+            <p className="sec-sub">
+              Recent website builds for local businesses. App and system case
+              studies are available on request — open any card for the full story.
+            </p>
+          </Reveal>
+        ) : null}
 
         <div className="work-grid">
           {projects.map((project, i) => (

@@ -52,24 +52,26 @@ const ICONS = {
   ),
 };
 
-export default function Services({ services }) {
+export default function Services({ services, standalone = false }) {
   return (
     <section id="services" className="section">
       <div className="wrap">
-        <Reveal className="sec-head sec-head--split">
-          <div>
-            <span className="kicker">What we do</span>
-            <h2 className="sec-title">
-              One team for the whole<br />
-              <span className="serif">digital side.</span>
-            </h2>
-          </div>
-          <p className="sec-sub">
-            Websites, apps, extensions, custom systems, social media and SEO —
-            designed and built around how your business actually works. Never
-            a template.
-          </p>
-        </Reveal>
+        {!standalone ? (
+          <Reveal className="sec-head sec-head--split">
+            <div>
+              <span className="kicker">What we do</span>
+              <h2 className="sec-title">
+                One team for the whole<br />
+                <span className="serif">digital side.</span>
+              </h2>
+            </div>
+            <p className="sec-sub">
+              Websites, apps, extensions, custom systems, social media and SEO —
+              designed and built around how your business actually works. Never
+              a template.
+            </p>
+          </Reveal>
+        ) : null}
 
         <div className="svc-grid">
           {services.map((svc, i) => (
@@ -102,7 +104,7 @@ export default function Services({ services }) {
               Websites, apps, extensions, custom systems, social media and SEO —
               designed to connect, not compete.
             </p>
-            <a href="#systems" className="textlink">
+            <a href="/systems/" className="textlink">
               See how it connects <span className="arr" aria-hidden="true">→</span>
             </a>
           </div>

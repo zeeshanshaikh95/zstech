@@ -5,6 +5,7 @@ import {
   SITE,
   aboutPage,
   locationPages,
+  sectionPages,
   servicePages,
 } from '../src/data/pages.js';
 
@@ -194,6 +195,45 @@ function aboutSchema() {
   };
 }
 
+function sectionSchema(page, url) {
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      businessNode(defaultArea),
+      {
+        '@type': 'WebSite',
+        '@id': `${SITE.url}/#website`,
+        url: `${SITE.url}/`,
+        name: SITE.name,
+        publisher: { '@id': `${SITE.url}/#business` },
+        inLanguage: 'en-IN',
+      },
+      {
+        '@type': 'WebPage',
+        '@id': `${url}#webpage`,
+        url,
+        name: page.metaTitle,
+        description: page.metaDescription,
+        isPartOf: { '@id': `${SITE.url}/#website` },
+        about: { '@id': `${SITE.url}/#business` },
+        breadcrumb: { '@id': `${url}#breadcrumb` },
+        primaryImageOfPage: {
+          '@type': 'ImageObject',
+          url: `${SITE.url}/og-image.png`,
+          width: 1200,
+          height: 630,
+        },
+        inLanguage: 'en-IN',
+        dateModified: today,
+      },
+      breadcrumbNode(url, [
+        { name: 'Home', url: `${SITE.url}/` },
+        { name: page.nav, url },
+      ]),
+    ],
+  };
+}
+
 function withSchema(html, schema) {
   return html.replace(
     /<script type="application\/ld\+json" id="page-schema">[\s\S]*?<\/script>/,
@@ -245,10 +285,32 @@ function noscriptFor(page, url) {
 </div></noscript>`;
 }
 
+function sectionNoscript(page, url) {
+  return `<noscript><div style="max-width:760px;margin:12vh auto;padding:0 24px;font-family:system-ui,sans-serif;color:#eef6ff;background:#060a11;line-height:1.65;">
+  <p><a style="color:#6fe6ff;" href="/">ZS Tech</a> · <a style="color:#6fe6ff;" href="${url}">${esc(page.nav)}</a></p>
+  <h1 style="font-size:34px;line-height:1.15;">${esc(page.h1)}</h1>
+  <p style="color:#9fb0c4;">${esc(page.lead)}</p>
+  <p style="color:#9fb0c4;">ZS Tech is based in Hyderabad, Telangana, India and works with businesses in Hyderabad, Mumbai and across India. Email <a style="color:#6fe6ff;" href="mailto:zstech103@gmail.com">zstech103@gmail.com</a> or call <a style="color:#6fe6ff;" href="tel:+919869706422">+91 98697 06442</a>.</p>
+  <p><a style="color:#6fe6ff;" href="/services/">Services</a> · <a style="color:#6fe6ff;" href="/systems/">Systems</a> · <a style="color:#6fe6ff;" href="/work/">Work</a> · <a style="color:#6fe6ff;" href="/social/">Social</a> · <a style="color:#6fe6ff;" href="/process/">Process</a> · <a style="color:#6fe6ff;" href="/contact/">Contact</a> · <a style="color:#6fe6ff;" href="/about/">About ZS Tech</a></p>
+</div></noscript>`;
+}
+
 async function writeRoute(routePath, html) {
   const dir = path.join(dist, routePath.replace(/^\/|\/$/g, ''));
   await mkdir(dir, { recursive: true });
   await writeFile(path.join(dir, 'index.html'), html);
+}
+
+for (const page of sectionPages) {
+  const url = `${SITE.url}${page.path}`;
+  let html = replaceMeta(template, {
+    title: page.metaTitle,
+    description: page.metaDescription,
+    url,
+  });
+  html = withSchema(html, sectionSchema(page, url));
+  html = html.replace(/<noscript>[\s\S]*?<\/noscript>/, sectionNoscript(page, url));
+  await writeRoute(page.path, html);
 }
 
 for (const page of servicePages) {
@@ -339,6 +401,11 @@ for (const page of locationPages) {
 
 const sitemapUrls = [
   { loc: `${SITE.url}/`, priority: '1.0', changefreq: 'weekly' },
+  ...sectionPages.map((page) => ({
+    loc: `${SITE.url}${page.path}`,
+    priority: '0.9',
+    changefreq: 'monthly',
+  })),
   ...servicePages.map((page) => ({
     loc: `${SITE.url}/services/${page.slug}/`,
     priority: '0.9',
@@ -374,5 +441,5 @@ ${sitemapUrls
 await writeFile(path.join(dist, 'sitemap.xml'), sitemap);
 
 console.log(
-  `SEO: generated ${servicePages.length} service pages, ${locationPages.length} location pages, about, 404 and sitemap.`
+  `SEO: generated ${sectionPages.length} section pages, ${servicePages.length} service pages, ${locationPages.length} location pages, about, 404 and sitemap.`
 );

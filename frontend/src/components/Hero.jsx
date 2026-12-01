@@ -48,10 +48,10 @@ export default function Hero() {
           </p>
 
           <div className="hero-actions">
-            <a href="#contact" className="btn btn-primary">
+            <a href="/contact/" className="btn btn-primary">
               Start a project <Arrow />
             </a>
-            <a href="#work" className="btn btn-ghost">
+            <a href="/work/" className="btn btn-ghost">
               See our work
             </a>
           </div>

@@ -33,10 +33,10 @@ export default function ContentPage({ page, path, crumbs, related = [] }) {
           <p className="page-lead">{page.lead}</p>
 
           <div className="page-actions">
-            <a className="btn btn-primary" href="/#contact">
+            <a className="btn btn-primary" href="/contact/">
               Get a fixed quote <span className="arr" aria-hidden="true">→</span>
             </a>
-            <a className="btn btn-ghost" href="/#work">
+            <a className="btn btn-ghost" href="/work/">
               See our work
             </a>
           </div>
@@ -103,7 +103,7 @@ export default function ContentPage({ page, path, crumbs, related = [] }) {
                 We reply within 24 hours with next steps and a fixed-price
                 plan.
               </p>
-              <a className="btn btn-primary" href="/#contact">
+              <a className="btn btn-primary" href="/contact/">
                 Get a quote <span className="arr" aria-hidden="true">→</span>
               </a>
               <a

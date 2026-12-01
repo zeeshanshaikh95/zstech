@@ -15,6 +15,12 @@ import MobileDrawer from './components/MobileDrawer.jsx';
 import Footer from './components/Footer.jsx';
 import HomePage from './pages/HomePage.jsx';
 import ContentPage from './pages/ContentPage.jsx';
+import ServicesPage from './pages/ServicesPage.jsx';
+import SystemsPage from './pages/SystemsPage.jsx';
+import WorkPage from './pages/WorkPage.jsx';
+import SocialPage from './pages/SocialPage.jsx';
+import ProcessPage from './pages/ProcessPage.jsx';
+import ContactPage from './pages/ContactPage.jsx';
 import NotFound from './pages/NotFound.jsx';
 
 const serviceLinks = (slugs) =>
@@ -72,6 +78,13 @@ function Site() {
         <Routes>
           <Route path="/" element={<HomePage />} />
 
+          <Route path="/services" element={<ServicesPage />} />
+          <Route path="/systems" element={<SystemsPage />} />
+          <Route path="/work" element={<WorkPage />} />
+          <Route path="/social" element={<SocialPage />} />
+          <Route path="/process" element={<ProcessPage />} />
+          <Route path="/contact" element={<ContactPage />} />
+
           {servicePages.map((page) => (
             <Route
               key={page.slug}
@@ -81,7 +94,7 @@ function Site() {
                   page={page}
                   path={`/services/${page.slug}/`}
                   crumbs={[
-                    { label: 'Services', href: '/#services' },
+                    { label: 'Services', href: '/services/' },
                     { label: page.nav },
                   ]}
                   related={[...serviceLinks(page.related), ...locationLinks]}
@@ -99,7 +112,7 @@ function Site() {
                   page={page}
                   path={`/locations/${page.slug}/`}
                   crumbs={[
-                    { label: 'Locations', href: '/#about' },
+                    { label: 'Locations', href: '/about/' },
                     { label: page.nav },
                   ]}
                   related={[

@@ -1,22 +1,24 @@
 import Reveal from './Reveal.jsx';
 
-export default function Process({ steps }) {
+export default function Process({ steps, standalone = false }) {
   return (
     <section id="process" className="section">
       <div className="wrap">
-        <Reveal className="sec-head sec-head--split">
-          <div>
-            <span className="kicker">How it works</span>
-            <h2 className="sec-title">
-              From first call<br />
-              to <span className="serif">live.</span>
-            </h2>
-          </div>
-          <p className="sec-sub">
-            A clear four-step process. You always know what is happening,
-            what comes next, and when it ships.
-          </p>
-        </Reveal>
+        {!standalone ? (
+          <Reveal className="sec-head sec-head--split">
+            <div>
+              <span className="kicker">How it works</span>
+              <h2 className="sec-title">
+                From first call<br />
+                to <span className="serif">live.</span>
+              </h2>
+            </div>
+            <p className="sec-sub">
+              A clear four-step process. You always know what is happening,
+              what comes next, and when it ships.
+            </p>
+          </Reveal>
+        ) : null}
 
         <div className="proc-grid">
           {steps.map((step, i) => (

@@ -30,7 +30,7 @@ const InstagramIcon = () => (
   </svg>
 );
 
-export default function Contact({ contact }) {
+export default function Contact({ contact, standalone = false }) {
   const toast = useToast();
   const [form, setForm] = useState({ name: '', email: '', message: '' });
 
@@ -64,16 +64,31 @@ export default function Contact({ contact }) {
         <Reveal>
           <div className="contact-panel">
             <div className="contact-copy">
-              <span className="kicker">Get in touch</span>
-              <h2 className="sec-title">
-                Let&apos;s build what<br />
-                <span className="serif">your business needs.</span>
-              </h2>
-              <p>
-                Tell us about the website, app or system you have in mind and we
-                will reply within 24 hours with ideas, a timeline and a fixed
-                price. No pressure, no jargon.
-              </p>
+              {!standalone ? (
+                <>
+                  <span className="kicker">Get in touch</span>
+                  <h2 className="sec-title">
+                    Let&apos;s build what<br />
+                    <span className="serif">your business needs.</span>
+                  </h2>
+                  <p>
+                    Tell us about the website, app or system you have in mind and we
+                    will reply within 24 hours with ideas, a timeline and a fixed
+                    price. No pressure, no jargon.
+                  </p>
+                </>
+              ) : (
+                <>
+                  <span className="kicker">Direct contact</span>
+                  <h2 className="sec-title">
+                    Prefer to <span className="serif">skip the form?</span>
+                  </h2>
+                  <p>
+                    Email, call or message on WhatsApp — whichever is easiest.
+                    We reply within 24 hours.
+                  </p>
+                </>
+              )}
 
               <div className="contact-list">
                 <a className="contact-row" href={`mailto:${email}`}>

@@ -26,7 +26,7 @@ export default function NotFound() {
           <a className="btn btn-primary" href="/">
             Back to home <span className="arr" aria-hidden="true">→</span>
           </a>
-          <a className="btn btn-ghost" href="/#contact">
+          <a className="btn btn-ghost" href="/contact/">
             Contact ZS Tech
           </a>
         </div>

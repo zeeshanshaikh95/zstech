@@ -67,12 +67,14 @@ export default function Footer({ contact }) {
 
           <nav className="foot-col" aria-label="Explore">
             <h3>Explore</h3>
-            <a href={anchor('hero')}>Home</a>
-            <a href={anchor('services')}>Services</a>
-            <a href={anchor('systems')}>Systems</a>
-            <a href={anchor('work')}>Work</a>
+            <a href="/">Home</a>
+            <a href="/services/">Services</a>
+            <a href="/systems/">Systems</a>
+            <a href="/work/">Work</a>
+            <a href="/social/">Social</a>
+            <a href="/process/">Process</a>
             <a href="/about/">About</a>
-            <a href={anchor('contact')}>Contact</a>
+            <a href="/contact/">Contact</a>
           </nav>
 
           <nav className="foot-col" aria-label="Services">

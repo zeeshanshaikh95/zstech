@@ -12,7 +12,7 @@ const TILES = [
   { label: '', className: 't9' },
 ];
 
-export default function Social({ social }) {
+export default function Social({ social, standalone = false }) {
   const items = social?.items ?? [];
   const plan = social?.plan ?? [];
   const results = social?.results ?? [];
@@ -21,16 +21,20 @@ export default function Social({ social }) {
     <section id="social" className="section">
       <div className="wrap social-grid">
         <div className="social-copy">
-          <span className="kicker">Social media</span>
-          <h2 className="sec-title">
-            Your socials,<br />
-            <span className="serif">handled.</span>
-          </h2>
-          <p className="sec-sub">
-            A website or app gets people to your door. Social keeps you in
-            their feed. We plan, create and post the whole thing — with polished
-            video editing that actually moves views.
-          </p>
+          {!standalone ? (
+            <>
+              <span className="kicker">Social media</span>
+              <h2 className="sec-title">
+                Your socials,<br />
+                <span className="serif">handled.</span>
+              </h2>
+              <p className="sec-sub">
+                A website or app gets people to your door. Social keeps you in
+                their feed. We plan, create and post the whole thing — with polished
+                video editing that actually moves views.
+              </p>
+            </>
+          ) : null}
 
           <div className="social-list">
             {items.map((item) => (
@@ -42,7 +46,7 @@ export default function Social({ social }) {
             ))}
           </div>
 
-          <a href="#contact" className="btn btn-primary social-cta">
+          <a href="/contact/" className="btn btn-primary social-cta">
             Get a social plan <span className="arr" aria-hidden="true">→</span>
           </a>
         </div>

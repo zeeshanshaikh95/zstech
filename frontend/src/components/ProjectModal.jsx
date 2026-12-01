@@ -91,13 +91,13 @@ export default function ProjectModal({ project, onClose, contact }) {
                 <a href={project.url} className="btn btn-primary" target="_blank" rel="noopener noreferrer">
                   Visit live site <span aria-hidden="true">↗</span>
                 </a>
-                <a href="#contact" className="btn btn-ghost" onClick={onClose}>
+                <a href="/contact/" className="btn btn-ghost" onClick={onClose}>
                   Build mine like this
                 </a>
               </>
             ) : (
               <>
-                <a href="#contact" className="btn btn-primary" onClick={onClose}>
+                <a href="/contact/" className="btn btn-primary" onClick={onClose}>
                   Build mine like this
                 </a>
                 <a href={contact?.whatsapp ?? 'https://wa.me/919869706422'} className="btn btn-ghost" target="_blank" rel="noopener noreferrer">
