@@ -159,6 +159,7 @@ Send a message on WhatsApp, email zstech103@gmail.com or use the contact form at
 - Glow by Parveen — natural and herbal beauty storefront with product catalogue and WhatsApp ordering
 - Health Harvest — dietitian website with consultation booking, meal plans and client stories
 - Blossom AC Services — AC repair and maintenance website with instant booking, service packages and support
+- Blue Miror — salon and aesthetic clinic website in Mira Road East with treatment prices, product library and WhatsApp booking
 - Employee Portfolios — profile-first personal portfolio websites for employees
 
 ## Technologies

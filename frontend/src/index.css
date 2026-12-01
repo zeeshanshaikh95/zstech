@@ -1441,6 +1441,34 @@ button {
   gap: 16px;
 }
 
+/* the trailing odd project becomes a full-width feature card */
+.work-grid > .reveal:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+.work-grid > .reveal:last-child:nth-child(odd) .work-card {
+  flex-direction: row;
+  align-items: stretch;
+  border-color: rgba(111, 230, 255, 0.2);
+}
+
+.work-grid > .reveal:last-child:nth-child(odd) .work-media {
+  width: 54%;
+  padding: 24px;
+  border-right: 1px solid var(--line);
+  border-bottom: 0;
+}
+
+.work-grid > .reveal:last-child:nth-child(odd) .work-media .preview {
+  max-width: 100%;
+}
+
+.work-grid > .reveal:last-child:nth-child(odd) .work-body {
+  width: 46%;
+  justify-content: center;
+  padding: 28px 30px;
+}
+
 .work-card {
   position: relative;
   display: flex;
@@ -3221,6 +3249,22 @@ button {
   .work-grid {
     grid-template-columns: 1fr;
     gap: 14px;
+  }
+
+  .work-grid > .reveal:last-child:nth-child(odd) .work-card {
+    flex-direction: column;
+  }
+
+  .work-grid > .reveal:last-child:nth-child(odd) .work-media {
+    width: 100%;
+    padding: 22px 22px 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .work-grid > .reveal:last-child:nth-child(odd) .work-body {
+    width: 100%;
+    padding: 20px 22px 22px;
   }
 
   .social-grid {

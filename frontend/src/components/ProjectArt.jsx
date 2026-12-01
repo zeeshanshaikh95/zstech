@@ -1,4 +1,13 @@
 const THEMES = {
+  bm: {
+    bg: '#26254b',
+    accent: '#e3c47a',
+    glow: 'rgba(227, 196, 122, 0.18)',
+    url: 'bluemiror.site',
+    mark: 'BM',
+    title: 'Salon, hair & aesthetic care.',
+    cta: 'Book a consultation',
+  },
   gbp: {
     bg: '#3b1226',
     accent: '#f472b6',

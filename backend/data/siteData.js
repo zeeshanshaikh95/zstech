@@ -63,6 +63,31 @@ export const services = [
 
 export const projects = [
   {
+    id: 'bm',
+    slug: 'blue-miror',
+    tag: 'Salon Website',
+    name: 'Blue Miror',
+    year: '2026',
+    url: 'https://www.bluemiror.site/',
+    description:
+      'A refined salon and aesthetic clinic website for Mira Road East — full treatment menu with prices, product library, gallery and WhatsApp consultation booking.',
+    summary:
+      'A calm, editorial salon website for Blue Miror — treatment pages with clear prices, professional product stories and one-tap WhatsApp booking.',
+    tagline: 'SALON · HAIR · SKIN · NAILS',
+    art: 'art-bm',
+    features: [
+      { icon: '💇', title: 'Treatment Menu', detail: 'Every service with clear published prices, from balayage to hydra facials.' },
+      { icon: '💬', title: 'WhatsApp Booking', detail: 'A consultation request flow that lands in the clinic’s WhatsApp with details ready.' },
+      { icon: '🧴', title: 'Product Library', detail: 'Professional product pages for L’Oréal, Moroccan, Plex, Perfect Touch and more.' },
+      { icon: '📍', title: 'Local Search Ready', detail: 'Treatment and location pages built for Mira Road East searches.' },
+    ],
+    outcomes: [
+      ['Live', 'Website Status'],
+      ['100%', 'Custom Design'],
+      ['1-tap', 'WhatsApp Booking'],
+    ],
+  },
+  {
     id: 'gbp',
     slug: 'glow-by-parveen',
     tag: 'Beauty Store',
