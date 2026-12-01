@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
 
 # Answer engines and AI crawlers
 User-agent: GPTBot

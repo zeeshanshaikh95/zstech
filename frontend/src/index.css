@@ -3284,6 +3284,26 @@ button {
   color: var(--text);
 }
 
+.foot-admin {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 7px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  color: var(--dim) !important;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.foot-admin:hover {
+  color: var(--accent-text) !important;
+  border-color: var(--line-2);
+  background: var(--accent-soft);
+}
+
 /* ---------- toast ---------- */
 
 #toast {
