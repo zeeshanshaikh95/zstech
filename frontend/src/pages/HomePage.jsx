@@ -1,6 +1,7 @@
 import siteData from '../../../backend/data/siteData.js';
 import { homeMeta } from '../data/pages.js';
 import usePageSeo from '../lib/usePageSeo.js';
+import useSiteData from '../lib/useSiteData.js';
 
 import Hero from '../components/Hero.jsx';
 import ImageMarquee from '../components/ImageMarquee.jsx';
@@ -21,7 +22,8 @@ import Contact from '../components/Contact.jsx';
 
 export default function HomePage() {
   usePageSeo(homeMeta);
-  const { contact } = siteData;
+  const data = useSiteData(siteData);
+  const { contact } = data;
 
   return (
     <>
@@ -30,16 +32,16 @@ export default function HomePage() {
       <ImageMarquee />
       <StoryProblem />
       <StoryShift />
-      <Services services={siteData.services} />
-      <Systems systems={siteData.systems} />
-      <Work projects={siteData.projects} contact={contact} />
+      <Services services={data.services} />
+      <Systems systems={data.systems} />
+      <Work projects={data.projects} contact={contact} />
       <Clients />
-      <Social social={siteData.socialMedia} />
-      <Process steps={siteData.processSteps} />
-      <Stats stats={siteData.stats} />
+      <Social social={data.socialMedia} />
+      <Process steps={data.processSteps} />
+      <Stats stats={data.stats} />
       <Entity contact={contact} />
-      <Testimonials testimonials={siteData.testimonials} />
-      <FAQ faq={siteData.faq} contact={contact} />
+      <Testimonials testimonials={data.testimonials} />
+      <FAQ faq={data.faq} contact={contact} />
       <Contact contact={contact} />
     </>
   );

@@ -1,11 +1,13 @@
 import siteData from '../../../backend/data/siteData.js';
 import { sectionSeo } from '../data/pages.js';
 import usePageSeo from '../lib/usePageSeo.js';
+import useSiteData from '../lib/useSiteData.js';
 import PageHero from '../components/PageHero.jsx';
 import Services from '../components/Services.jsx';
 
 export default function ServicesPage() {
   usePageSeo(sectionSeo('services'));
+  const data = useSiteData(siteData);
 
   return (
     <>
@@ -20,7 +22,7 @@ export default function ServicesPage() {
           </>
         }
       />
-      <Services services={siteData.services} standalone />
+      <Services services={data.services} standalone />
     </>
   );
 }
