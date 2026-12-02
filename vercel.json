@@ -3,6 +3,18 @@
   "installCommand": "npm install",
   "buildCommand": "npm run build",
   "outputDirectory": "frontend/dist",
+  "redirects": [
+    {
+      "source": "/admin/:path*",
+      "destination": "https://my.zstech.space/admin/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/admin",
+      "destination": "https://my.zstech.space/admin/",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/(.*)",

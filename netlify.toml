@@ -14,6 +14,19 @@
   to = "/.netlify/functions/api/:splat"
   status = 200
 
+# The old demo admin is gone. Send every old admin URL to the Supabase admin.
+[[redirects]]
+  from = "/admin/*"
+  to = "https://my.zstech.space/admin/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/admin"
+  to = "https://my.zstech.space/admin/"
+  status = 301
+  force = true
+
 # Security headers
 [[headers]]
   for = "/*"

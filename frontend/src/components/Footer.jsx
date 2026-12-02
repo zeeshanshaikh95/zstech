@@ -107,7 +107,7 @@ export default function Footer({ contact }) {
           <div className="fl">
             <a href={contact?.instagram ?? 'https://instagram.com/zstech10'} target="_blank" rel="noopener noreferrer">Instagram</a>
             <a href={`mailto:${contact?.email ?? 'zstech103@gmail.com'}`}>Email</a>
-            <a className="foot-admin" href="/admin/" rel="nofollow">Admin</a>
+            <a className="foot-admin" href="https://my.zstech.space/admin" rel="nofollow">Admin</a>
             <a href={anchor('hero')}>Back to top ↑</a>
           </div>
         </div>

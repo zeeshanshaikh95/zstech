@@ -1,0 +1,2 @@
+/admin/*  https://my.zstech.space/admin/:splat  301!
+/admin    https://my.zstech.space/admin/       301!
