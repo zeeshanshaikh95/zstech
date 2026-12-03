@@ -38,7 +38,7 @@ export function LandingServices({ services }) {
     <section className="lp-section lp-services" id="services">
       <div className="lp-section-label lp-reveal">
         <span>02 / What we build</span>
-        <span>Six ways we carry the weight</span>
+        <span>End to end, one team</span>
       </div>
       <div className="lp-services-head">
         <h2 className="lp-display lp-reveal">
