@@ -10,10 +10,11 @@ import {
 } from './data/pages.js';
 
 import ScrollProgress from './components/ScrollProgress.jsx';
+import SmoothScroll from './components/SmoothScroll.jsx';
 import Navbar from './components/Navbar.jsx';
 import MobileDrawer from './components/MobileDrawer.jsx';
 import Footer from './components/Footer.jsx';
-import HomePage from './pages/HomePage.jsx';
+import ScrollHomePage from './pages/ScrollHomePage.jsx';
 import ContentPage from './pages/ContentPage.jsx';
 import ServicesPage from './pages/ServicesPage.jsx';
 import SystemsPage from './pages/SystemsPage.jsx';
@@ -70,13 +71,14 @@ function Site() {
   return (
     <>
       <a className="skip" href="#main">Skip to content</a>
+      <SmoothScroll />
       <ScrollProgress />
       <Navbar menuOpen={menuOpen} onToggle={toggleMenu} onClose={closeMenu} />
       <MobileDrawer open={menuOpen} onClose={closeMenu} contact={contact} />
 
       <main id="main">
         <Routes>
-          <Route path="/" element={<HomePage />} />
+          <Route path="/" element={<ScrollHomePage />} />
 
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/systems" element={<SystemsPage />} />

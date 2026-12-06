@@ -39,7 +39,10 @@ export function mergeSiteData(base, rows) {
 
   const services = [...(base.services || [])];
   byKind('services').forEach((row) => {
-    const index = services.findIndex((item) => norm(item.title) === norm(row.title));
+    const slug = slugify(row.title);
+    const index = services.findIndex(
+      (item) => norm(item.title) === norm(row.title) || item.id === slug
+    );
     if (!row.visible) {
       if (index >= 0) services.splice(index, 1);
       return;

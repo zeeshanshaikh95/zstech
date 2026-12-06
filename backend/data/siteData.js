@@ -125,6 +125,7 @@ export const projects = [
     name: 'Health Harvest',
     year: '2025',
     owner: 'Afreen Mohsin Khan',
+    image: '/images/project-health-harvest.jpg',
     description:
       'A warm, conversion-driven platform for dietitian Afreen Mohsin Khan — meal plans, consultation booking and client success stories.',
     summary:
@@ -149,6 +150,7 @@ export const projects = [
     tag: 'Employee Portfolios',
     name: 'Portfolio For Employees',
     year: '2025',
+    image: '/images/project-portfolio.jpg',
     description:
       'Polished, profile-first portfolios that turn employee bios into personal brands recruiters actually remember.',
     summary:
