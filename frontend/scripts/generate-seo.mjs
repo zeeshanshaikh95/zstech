@@ -4,10 +4,12 @@ import { fileURLToPath } from 'node:url';
 import {
   SITE,
   aboutPage,
+  homeMeta,
   locationPages,
   sectionPages,
   servicePages,
 } from '../src/data/pages.js';
+import siteData from '../../backend/data/siteData.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const dist = path.resolve(__dirname, '../dist');
@@ -59,13 +61,16 @@ function businessNode(areaServed) {
     '@type': ['ProfessionalService', 'LocalBusiness'],
     '@id': `${SITE.url}/#business`,
     name: SITE.name,
+    alternateName: ['ZS Tech Digital Studio', 'zstech.space', 'ZS Tech Hyderabad', 'ZS Tech India'],
     url: `${SITE.url}/`,
     logo: `${SITE.url}/logo.png`,
     image: `${SITE.url}/og-image.png`,
     email: SITE.email,
     telephone: SITE.phoneRaw,
     description:
-      'ZS Tech is a web development and custom software studio based in Hyderabad, India. We build websites, business apps, extensions and systems for businesses in Hyderabad, Mumbai, across India and internationally.',
+      'ZS Tech (zstech.space) is a web development and custom software studio based in Hyderabad, India. We build websites, business apps, extensions and systems for businesses in Hyderabad, Mumbai, across India and internationally.',
+    disambiguatingDescription:
+      'ZS Tech (zstech.space) is an independent web development studio based in Hyderabad, India. It is not affiliated with ZSTECH LTD (zstech.uk), ZS Tech Industrial Solutions (zstech.com.pk), or other companies using a similar name.',
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Hyderabad',
@@ -73,7 +78,19 @@ function businessNode(areaServed) {
       addressCountry: 'IN',
     },
     areaServed,
-    sameAs: [SITE.instagram],
+    sameAs: [
+      SITE.instagram,
+      'https://followloop.zstech.space/',
+      'https://my.zstech.space/',
+    ],
+    contactPoint: {
+      '@type': 'ContactPoint',
+      telephone: SITE.phoneRaw,
+      email: SITE.email,
+      contactType: 'customer service',
+      areaServed: 'IN',
+      availableLanguage: ['English', 'Hindi'],
+    },
     founder: {
       '@type': 'Person',
       name: 'Shaikh Zeeshan',
@@ -124,6 +141,7 @@ function serviceSchema(page, url, areaServed, crumbs) {
         '@id': `${SITE.url}/#website`,
         url: `${SITE.url}/`,
         name: SITE.name,
+        alternateName: ['zstech.space', 'ZS Tech Hyderabad', 'ZS Tech India'],
         publisher: { '@id': `${SITE.url}/#business` },
         inLanguage: 'en-IN',
       },
@@ -205,6 +223,7 @@ function sectionSchema(page, url) {
         '@id': `${SITE.url}/#website`,
         url: `${SITE.url}/`,
         name: SITE.name,
+        alternateName: ['zstech.space', 'ZS Tech Hyderabad', 'ZS Tech India'],
         publisher: { '@id': `${SITE.url}/#business` },
         inLanguage: 'en-IN',
       },
@@ -295,6 +314,81 @@ function sectionNoscript(page, url) {
 </div></noscript>`;
 }
 
+const stripNoscript = (html) => html.replace(/<noscript>[\s\S]*?<\/noscript>/, '');
+
+const injectRoot = (html, content) =>
+  html.replace('<div id="root"></div>', `<div id="root">${content}</div>`);
+
+const staticFor = (page, url) =>
+  noscriptFor(page, url)
+    .replace(/^<noscript>/, '')
+    .replace(/<\/noscript>\s*$/, '');
+
+const sectionStaticFor = (page, url) =>
+  sectionNoscript(page, url)
+    .replace(/^<noscript>/, '')
+    .replace(/<\/noscript>\s*$/, '');
+
+function homeFallback() {
+  const serviceList = siteData.services
+    .map(
+      (service) =>
+        `<li><strong>${esc(service.title)}</strong> — ${esc(service.description)} <a href="/services/${service.id}/">Learn more</a></li>`
+    )
+    .join('');
+  const projectList = siteData.projects
+    .slice(0, 4)
+    .map(
+      (project) =>
+        `<li><strong>${esc(project.name)}</strong> — ${esc(project.summary || project.description)}</li>`
+    )
+    .join('');
+  const locationList = locationPages
+    .map(
+      (page) =>
+        `<li><a href="/locations/${page.slug}/">${esc(page.nav)} web development</a></li>`
+    )
+    .join('');
+  const faqList = siteData.faq
+    .slice(0, 5)
+    .map((item) => `<h3>${esc(item.q)}</h3><p>${esc(item.a)}</p>`)
+    .join('');
+  const email = siteData.contact?.email || SITE.email;
+  const phone = siteData.contact?.phone || SITE.phone;
+
+  return `<div class="seo-fallback" style="max-width:860px;margin:0 auto;padding:48px 24px;font-family:system-ui,sans-serif;color:#eef6ff;background:#060a11;line-height:1.65;">
+  <p style="color:#9fb0c4;"><a style="color:#6fe6ff;" href="/">ZS Tech</a> · zstech.space · Hyderabad · Mumbai · India &amp; worldwide</p>
+  <h1 style="font-size:38px;line-height:1.12;">ZS Tech — web development, apps and software in Hyderabad &amp; Mumbai</h1>
+  <p style="color:#9fb0c4;">ZS Tech (zstech.space) is an independent web development and custom software studio based in Hyderabad, Telangana, India. We build custom websites, business apps, browser extensions and business systems for businesses in Hyderabad, Mumbai, across India and internationally. We also provide social media management and SEO.</p>
+  <p style="color:#9fb0c4;"><strong>Not the same company:</strong> ZS Tech (zstech.space) is not affiliated with ZSTECH LTD (zstech.uk), ZS Tech Industrial Solutions (zstech.com.pk), or other companies using a similar name.</p>
+  <h2 style="font-size:22px;margin-top:28px;">Services</h2>
+  <ul style="color:#9fb0c4;padding-left:22px;">${serviceList}</ul>
+  <h2 style="font-size:22px;margin-top:28px;">Selected work</h2>
+  <ul style="color:#9fb0c4;padding-left:22px;">${projectList}</ul>
+  <h2 style="font-size:22px;margin-top:28px;">Locations</h2>
+  <ul style="color:#9fb0c4;padding-left:22px;">${locationList}</ul>
+  <h2 style="font-size:22px;margin-top:28px;">About ZS Tech</h2>
+  <p style="color:#9fb0c4;">ZS Tech is led by founder and developer Shaikh Zeeshan. The studio works with small businesses, clinics, salons, studios, restaurants, D2C brands and growing teams that need a credible website, a business app, an extension, custom software, social media management or SEO.</p>
+  <h2 style="font-size:22px;margin-top:28px;">Frequently asked questions</h2>
+  <div style="color:#9fb0c4;">${faqList}</div>
+  <h2 style="font-size:22px;margin-top:28px;">Contact ZS Tech</h2>
+  <p style="color:#9fb0c4;">Email <a style="color:#6fe6ff;" href="mailto:${esc(email)}">${esc(email)}</a> or call <a style="color:#6fe6ff;" href="tel:${esc(SITE.phoneRaw)}">${esc(phone)}</a>. Hyderabad · Mumbai · India &amp; worldwide.</p>
+  <p><a style="color:#6fe6ff;" href="/contact/">Start a project</a> · <a style="color:#6fe6ff;" href="/about/">About ZS Tech</a> · <a style="color:#6fe6ff;" href="/llms.txt">Site summary for AI</a></p>
+</div>`;
+}
+
+{
+  const url = `${SITE.url}/`;
+  let html = stripNoscript(template);
+  html = replaceMeta(html, {
+    title: homeMeta.title,
+    description: homeMeta.description,
+    url,
+  });
+  html = injectRoot(html, homeFallback());
+  await writeFile(path.join(dist, 'index.html'), html);
+}
+
 async function writeRoute(routePath, html) {
   const dir = path.join(dist, routePath.replace(/^\/|\/$/g, ''));
   await mkdir(dir, { recursive: true });
@@ -309,7 +403,7 @@ for (const page of sectionPages) {
     url,
   });
   html = withSchema(html, sectionSchema(page, url));
-  html = html.replace(/<noscript>[\s\S]*?<\/noscript>/, sectionNoscript(page, url));
+  html = injectRoot(stripNoscript(html), sectionStaticFor(page, url));
   await writeRoute(page.path, html);
 }
 
@@ -329,7 +423,7 @@ for (const page of servicePages) {
       { name: page.nav, url },
     ])
   );
-  html = html.replace(/<noscript>[\s\S]*?<\/noscript>/, noscriptFor(page, url));
+  html = injectRoot(stripNoscript(html), staticFor(page, url));
   await writeRoute(routePath, html);
 }
 
@@ -353,7 +447,7 @@ for (const page of locationPages) {
       { name: page.nav, url },
     ])
   );
-  html = html.replace(/<noscript>[\s\S]*?<\/noscript>/, noscriptFor(page, url));
+  html = injectRoot(stripNoscript(html), staticFor(page, url));
   await writeRoute(routePath, html);
 }
 
@@ -366,7 +460,7 @@ for (const page of locationPages) {
     url,
   });
   html = withSchema(html, aboutSchema());
-  html = html.replace(/<noscript>[\s\S]*?<\/noscript>/, noscriptFor(aboutPage, url));
+  html = injectRoot(stripNoscript(html), staticFor(aboutPage, url));
   await writeRoute(routePath, html);
 }
 

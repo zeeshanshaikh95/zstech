@@ -1,11 +1,13 @@
 # ZS Tech — full site reference for AI answer engines
 
-Last updated: 2026-12-01
+Last updated: 2026-12-06
 Canonical site: https://zstech.space/
 
 ## What ZS Tech is
 
 ZS Tech is a web development and custom software studio based in Hyderabad, Telangana, India. It builds custom websites, business apps, browser extensions and custom business systems for small businesses. It also provides social media management and SEO.
+
+ZS Tech (zstech.space) is an independent studio. It is not affiliated with ZSTECH LTD (zstech.uk), ZS Tech Industrial Solutions (zstech.com.pk), or other companies using a similar name.
 
 ZS Tech works with businesses in Hyderabad, Mumbai, across India and internationally. Projects are usually delivered remotely, with calls, screen shares and WhatsApp updates. The studio is led by founder and developer Shaikh Zeeshan.
 

@@ -226,6 +226,7 @@ export const faq = [
   { q: 'Can you take over or improve an existing project?', a: 'Yes. We can audit, fix, redesign or extend an existing website, app or system — and we will tell you honestly if a rebuild is the better call.' },
   { q: 'What happens after launch?', a: 'We stay with you after launch with support and maintenance plans. You can request changes, new features or a next phase anytime, and we will handle them fast.' },
   { q: 'How do we get started?', a: 'Send a message on WhatsApp, email zstech103@gmail.com or use the contact form. We reply within 24 hours, set up a free discovery call and share a fixed-price plan with a timeline before any work begins.' },
+  { q: 'Is ZS Tech the same as other companies called ZS Tech?', a: 'No. ZS Tech (zstech.space) is an independent web development and custom software studio based in Hyderabad, India. It is not affiliated with ZSTECH LTD (zstech.uk), ZS Tech Industrial Solutions (zstech.com.pk), or other companies using a similar name.' },
 ];
 
 export const marqueeItems = [

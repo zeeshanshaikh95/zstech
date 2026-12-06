@@ -12,9 +12,9 @@ export const SITE = {
 
 export const homeMeta = {
   path: '/',
-  title: 'Web Development, Apps & Software in Hyderabad & Mumbai | ZS Tech',
+  title: 'ZS Tech | Web Development Company in Hyderabad & Mumbai',
   description:
-    'ZS Tech builds the websites, systems and social presence that carry the digital weight for businesses in Hyderabad, Mumbai, across India and internationally.',
+    'ZS Tech (zstech.space) builds custom websites, business apps, extensions and software systems for businesses in Hyderabad, Mumbai, across India and internationally.',
 };
 
 export const servicePages = [

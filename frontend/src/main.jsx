@@ -5,7 +5,10 @@ import './index.css';
 
 document.documentElement.classList.add('js');
 
-ReactDOM.createRoot(document.getElementById('root')).render(
+const rootElement = document.getElementById('root');
+rootElement.replaceChildren();
+
+ReactDOM.createRoot(rootElement).render(
   <React.StrictMode>
     <App />
   </React.StrictMode>

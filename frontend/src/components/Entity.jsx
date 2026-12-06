@@ -26,6 +26,11 @@ export default function Entity({ contact }) {
             internationally.
           </p>
           <p>
+            ZS Tech (zstech.space) is an independent studio. It is not
+            affiliated with ZSTECH LTD (zstech.uk), ZS Tech Industrial
+            Solutions (zstech.com.pk), or other companies using a similar name.
+          </p>
+          <p>
             No account managers. No hidden team. The person who scopes your
             project is the person who builds it.
           </p>

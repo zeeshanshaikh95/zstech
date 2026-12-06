@@ -49,7 +49,7 @@ export default function Hero() {
         <div className="hero-copy">
           <span className="pill">
             <span className="dot" aria-hidden="true" />
-            Hyderabad · Mumbai · India &amp; worldwide
+            ZS Tech · Hyderabad · Mumbai · India &amp; worldwide
           </span>
 
           <h1 className="hero-title">
