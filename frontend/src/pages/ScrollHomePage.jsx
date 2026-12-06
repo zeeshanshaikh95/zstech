@@ -268,12 +268,12 @@ function Reels() {
         <div className="sx-phones">
           <div className="sx-phone sx-phone--one" data-phone>
             <div className="sx-phone-notch" aria-hidden="true" />
-            <img src="/images/mobile-blue-miror.jpg" alt="Blue Miror mobile website" loading="lazy" decoding="async" />
+            <img src="/images/mobile-blue-miror.jpg" alt="Blue Miror mobile website" decoding="async" />
             <div className="sx-phone-caption"><span>Blue Miror</span><i>Live</i></div>
           </div>
           <div className="sx-phone sx-phone--two" data-phone>
             <div className="sx-phone-notch" aria-hidden="true" />
-            <img src="/images/mobile-glow.jpg" alt="Glow by Parveen mobile website" loading="lazy" decoding="async" />
+            <img src="/images/mobile-glow.jpg" alt="Glow by Parveen mobile website" decoding="async" />
             <div className="sx-phone-caption"><span>Glow by Parveen</span><i>Live</i></div>
           </div>
           <div className="sx-float-card sx-float-card--one">
