@@ -14,7 +14,7 @@ export const homeMeta = {
   path: '/',
   title: 'ZS Tech | Web Development Company in Hyderabad & Mumbai',
   description:
-    'ZS Tech (zstech.space) builds custom websites, business apps, extensions and software systems for businesses in Hyderabad, Mumbai, across India and internationally.',
+    'ZS Tech builds custom websites, business apps, extensions and software for businesses in Hyderabad, Mumbai, across India and internationally.',
 };
 
 export const servicePages = [
@@ -95,7 +95,7 @@ export const servicePages = [
     nav: 'Business Apps',
     metaTitle: 'Business App Development in Hyderabad & Mumbai | ZS Tech',
     metaDescription:
-      'Custom mobile and web apps for businesses — booking, loyalty, field teams and internal tools. Built in Hyderabad, deployed across India and internationally.',
+      'Mobile and web apps for businesses — booking, loyalty, field teams and internal tools. Built in Hyderabad, deployed across India and internationally.',
     kicker: 'App development',
     h1: 'Business app development for growing companies',
     lead:
@@ -239,7 +239,7 @@ export const servicePages = [
     nav: 'Custom Systems',
     metaTitle: 'Custom Software & Business Systems | ZS Tech',
     metaDescription:
-      'Custom CRM, inventory, billing, booking and operations systems built around your business. Based in Hyderabad, serving Mumbai, India and international clients.',
+      'CRM, inventory, billing, booking and operations systems built around your business. Based in Hyderabad, serving Mumbai, India and international clients.',
     kicker: 'Custom software',
     h1: 'Custom software and business systems for growing companies',
     lead:
@@ -565,7 +565,7 @@ export const aboutPage = {
   slug: 'about',
   metaTitle: 'About ZS Tech | Hyderabad & Mumbai Studio',
   metaDescription:
-    'ZS Tech is a web development and custom software studio led by Shaikh Zeeshan. We work with businesses in Hyderabad, Mumbai, across India and internationally.',
+    'ZS Tech is a web development and custom software studio. We work with businesses in Hyderabad, Mumbai, across India and internationally.',
   kicker: 'About',
   h1: 'A digital studio built for practical business problems',
   lead:

@@ -254,9 +254,12 @@ function sectionSchema(page, url) {
 }
 
 function withSchema(html, schema) {
+  const entities = schema['@graph']
+    ? schema['@graph'].map((entity) => ({ '@context': 'https://schema.org', ...entity }))
+    : schema;
   return html.replace(
     /<script type="application\/ld\+json" id="page-schema">[\s\S]*?<\/script>/,
-    `<script type="application/ld+json" id="page-schema">${JSON.stringify(schema)}</script>`
+    `<script type="application/ld+json" id="page-schema">${JSON.stringify(entities)}</script>`
   );
 }
 
