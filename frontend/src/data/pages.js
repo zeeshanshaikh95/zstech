@@ -628,6 +628,18 @@ export const sectionPages = [
       'Off-the-shelf tools force you to work their way. We build the CRM, booking, inventory, billing and automation systems your team actually needs.',
   },
   {
+    slug: 'products',
+    path: '/products/',
+    nav: 'Products',
+    metaTitle: 'Our Products | Extensions, Apps & Tools by ZS Tech',
+    metaDescription:
+      'Products by ZS Tech: FollowLoop Gmail reminders, ZioPDF offline PDF tools, SalonPulse, BuyLoop tracker, Trizla offline CRM and the client portal.',
+    kicker: 'Our products',
+    h1: 'Software we built, ready to use',
+    lead:
+      'Tools we designed, built and maintain ourselves \u2014 open any one and start using it today. Some are free Chrome extensions, some run your whole shop.',
+  },
+  {
     slug: 'work',
     path: '/work/',
     nav: 'Work',

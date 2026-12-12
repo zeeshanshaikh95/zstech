@@ -91,6 +91,9 @@ export default function Navbar({ menuOpen, onToggle, onClose }) {
                   <span className="nav-dropdown-desc">{desc}</span>
                 </a>
               ))}
+              <a className="nav-dropdown-all" href="/products/">
+                View all products <span className="arr" aria-hidden="true">\u2192</span>
+              </a>
             </div>
           </div>
 

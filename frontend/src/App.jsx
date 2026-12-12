@@ -18,6 +18,7 @@ import ScrollHomePage from './pages/ScrollHomePage.jsx';
 import ContentPage from './pages/ContentPage.jsx';
 import ServicesPage from './pages/ServicesPage.jsx';
 import SystemsPage from './pages/SystemsPage.jsx';
+import ProductsPage from './pages/ProductsPage.jsx';
 import WorkPage from './pages/WorkPage.jsx';
 import SocialPage from './pages/SocialPage.jsx';
 import ProcessPage from './pages/ProcessPage.jsx';
@@ -82,6 +83,7 @@ function Site() {
 
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/systems" element={<SystemsPage />} />
+          <Route path="/products" element={<ProductsPage />} />
           <Route path="/work" element={<WorkPage />} />
           <Route path="/social" element={<SocialPage />} />
           <Route path="/process" element={<ProcessPage />} />

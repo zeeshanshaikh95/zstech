@@ -70,6 +70,7 @@ export default function Footer({ contact }) {
             <a href="/">Home</a>
             <a href="/services/">Services</a>
             <a href="/systems/">Systems</a>
+            <a href="/products/">Products</a>
             <a href="/work/">Work</a>
             <a href="/social/">Social</a>
             <a href="/process/">Process</a>

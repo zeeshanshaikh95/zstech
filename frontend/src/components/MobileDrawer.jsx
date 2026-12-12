@@ -65,6 +65,10 @@ export default function MobileDrawer({ open, onClose, contact }) {
               <span className="drawer-product-desc">{desc}</span>
             </a>
           ))}
+          <a href="/products/" onClick={onClose}>
+            <span className="drawer-product-name">View all products</span>
+            <span className="drawer-product-desc">Every ZS Tech product, in one place</span>
+          </a>
         </div>
 
         <div className="drawer-foot">
