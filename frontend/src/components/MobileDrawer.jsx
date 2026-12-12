@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
-import { NAV_LINKS } from './Navbar.jsx';
+import { NAV_LINKS, PRODUCT_LINKS } from './Navbar.jsx';
 import BrandMark from './BrandMark.jsx';
 
 export default function MobileDrawer({ open, onClose, contact }) {
@@ -56,6 +56,16 @@ export default function MobileDrawer({ open, onClose, contact }) {
             </a>
           ))}
         </nav>
+
+        <div className="drawer-products">
+          <p className="drawer-products-title">Products</p>
+          {PRODUCT_LINKS.map(({ href, label, desc }) => (
+            <a key={href} href={href} onClick={onClose}>
+              <span className="drawer-product-name">{label}</span>
+              <span className="drawer-product-desc">{desc}</span>
+            </a>
+          ))}
+        </div>
 
         <div className="drawer-foot">
           <a className="btn btn-primary" href="/contact/" onClick={onClose}>
