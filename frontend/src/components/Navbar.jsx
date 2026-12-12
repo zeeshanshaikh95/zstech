@@ -24,12 +24,7 @@ export const PRODUCT_LINKS = [
 
 export default function Navbar({ menuOpen, onToggle, onClose }) {
   const [scrolled, setScrolled] = useState(false);
-  const [productsOpen, setProductsOpen] = useState(false);
   const { pathname } = useLocation();
-
-  useEffect(() => {
-    setProductsOpen(false);
-  }, [pathname]);
 
   useEffect(() => {
     let raf = 0;
@@ -71,19 +66,13 @@ export default function Navbar({ menuOpen, onToggle, onClose }) {
             </a>
           ))}
 
-          <div className={`nav-dropdown ${productsOpen ? 'open' : ''}`}>
-            <button
-              type="button"
-              className="nav-dropdown-btn"
-              aria-haspopup="true"
-              aria-expanded={productsOpen}
-              onClick={() => setProductsOpen((value) => !value)}
-            >
+          <div className="nav-dropdown">
+            <a className="nav-dropdown-btn" href="/products/">
               Products
               <svg className="nav-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M2.5 4.5 6 8l3.5-3.5" />
               </svg>
-            </button>
+            </a>
             <div className="nav-dropdown-panel">
               {PRODUCT_LINKS.map(({ href, label, desc }) => (
                 <a key={href} href={href}>
@@ -92,7 +81,7 @@ export default function Navbar({ menuOpen, onToggle, onClose }) {
                 </a>
               ))}
               <a className="nav-dropdown-all" href="/products/">
-                View all products <span className="arr" aria-hidden="true">\u2192</span>
+                View all products <span className="arr" aria-hidden="true">→</span>
               </a>
             </div>
           </div>
